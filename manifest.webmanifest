@@ -1,6 +1,6 @@
 {
-  "name": "Svenska Läsaren – Läsning på svenska",
-  "short_name": "Läsning",
+  "name": "Svenska Läsaren – Lecture en suédois",
+  "short_name": "Lecture",
   "description": "Lire et écouter des textes en suédois, du niveau A1 au C2.",
   "id": "./",
   "start_url": "./",
@@ -9,7 +9,7 @@
   "orientation": "portrait",
   "background_color": "#F1F2EE",
   "theme_color": "#1D594B",
-  "lang": "en",
+  "lang": "fr",
   "dir": "ltr",
   "categories": ["education", "books"],
   "icons": [

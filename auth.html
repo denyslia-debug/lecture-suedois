@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Account - Svenska Läsaren</title>
+<title>Compte - Svenska Läsaren</title>
 <style>
   :root {
     --bg: #f6f3ec;
@@ -122,37 +122,37 @@
 </head>
 <body>
 <main>
-  <h1>Account</h1>
+  <h1>Compte</h1>
   <p id="config-status" class="notice" hidden></p>
 
   <section id="signed-out" aria-labelledby="auth-title">
-    <h2 id="auth-title" style="font-size:1.1rem;margin:0 0 12px;">Sign in or create an account</h2>
+    <h2 id="auth-title" style="font-size:1.1rem;margin:0 0 12px;">Se connecter ou créer un compte</h2>
     <form id="auth-form" novalidate>
       <label>
-        Email
+        E-mail
         <input type="email" id="email" name="email" autocomplete="email" required>
       </label>
       <label>
-        Password
+        Mot de passe
         <input type="password" id="password" name="password" autocomplete="current-password" required>
       </label>
       <div class="actions">
-        <button type="submit" id="btn-signin">Sign in</button>
-        <button type="button" id="btn-signup" class="secondary">Sign up</button>
+        <button type="submit" id="btn-signin">Se connecter</button>
+        <button type="button" id="btn-signup" class="secondary">Créer un compte</button>
       </div>
     </form>
   </section>
 
   <section id="signed-in" hidden>
-    <p>Signed in as <strong id="user-email"></strong></p>
+    <p>Connecté en tant que <strong id="user-email"></strong></p>
     <div class="actions">
-      <button type="button" id="btn-signout">Sign out</button>
+      <button type="button" id="btn-signout">Se déconnecter</button>
     </div>
   </section>
 
   <p id="message" role="status" aria-live="polite"></p>
 
-  <p class="footer"><a href="./index.html">Back to the app</a></p>
+  <p class="footer"><a href="./index.html">Retour à l'application</a></p>
 </main>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
@@ -194,14 +194,14 @@
 
   function errorText(err) {
     var msg = err && typeof err.message === "string" ? err.message : "";
-    return msg || "Something went wrong. Please try again.";
+    return msg || "Une erreur est survenue. Veuillez réessayer.";
   }
 
   function isPlaceholder(value) {
     return typeof value !== "string" || value.trim() === "" || value.indexOf(PLACEHOLDER_MARK) !== -1;
   }
 
-  // Enables or disables every control according to configuration and any call in progress.
+  // Active ou désactive tous les contrôles selon la configuration et tout appel en cours.
   function syncControls() {
     var active = configured && !busy;
     els.email.disabled = !active;
@@ -216,16 +216,16 @@
     syncControls();
   }
 
-  // Creates the Supabase client. Returns false (and disables the form) when the service is not usable.
+  // Crée le client Supabase. Renvoie false (et désactive le formulaire) lorsque le service n'est pas utilisable.
   function initClient() {
     var cfg = window.SUPABASE_CONFIG || {};
 
     if (isPlaceholder(cfg.url) || isPlaceholder(cfg.anonKey)) {
-      showConfigNotice("Account service not configured yet");
+      showConfigNotice("Le service de compte n'est pas encore configuré");
       return false;
     }
     if (!window.supabase || typeof window.supabase.createClient !== "function") {
-      showConfigNotice("Account service could not be loaded. Check your connection and reload the page.");
+      showConfigNotice("Le service de compte n'a pas pu être chargé. Vérifiez votre connexion et rechargez la page.");
       return false;
     }
     try {
@@ -234,12 +234,12 @@
       });
       return true;
     } catch (err) {
-      showConfigNotice("Account service could not be started.");
+      showConfigNotice("Le service de compte n'a pas pu être démarré.");
       return false;
     }
   }
 
-  // Shows the signed-in or signed-out view from the current session (null when signed out).
+  // Affiche la vue connecté ou déconnecté selon la session en cours (null si déconnecté).
   function renderSessionState(session) {
     var user = session && session.user ? session.user : null;
     els.signedIn.hidden = !user;
@@ -251,16 +251,16 @@
     return { email: els.email.value.trim(), password: els.password.value };
   }
 
-  // Returns an error message for the user, or an empty string when the input is acceptable.
+  // Renvoie un message d'erreur pour l'utilisateur, ou une chaîne vide si la saisie est acceptable.
   function validateCredentials(creds, checkLength) {
     if (!creds.email || creds.email.indexOf("@") === -1) {
-      return "Please enter a valid email address.";
+      return "Veuillez saisir une adresse e-mail valide.";
     }
     if (!creds.password) {
-      return "Please enter your password.";
+      return "Veuillez saisir votre mot de passe.";
     }
     if (checkLength && creds.password.length < MIN_PASSWORD_LENGTH) {
-      return "Password must be at least " + MIN_PASSWORD_LENGTH + " characters.";
+      return "Le mot de passe doit contenir au moins " + MIN_PASSWORD_LENGTH + " caractères.";
     }
     return "";
   }
@@ -272,7 +272,7 @@
     if (problem) { showMessage(problem, true); return; }
 
     setBusy(true);
-    showMessage("Creating your account...");
+    showMessage("Création de votre compte...");
     try {
       var result = await client.auth.signUp({ email: creds.email, password: creds.password });
       if (result.error) {
@@ -280,9 +280,9 @@
         return;
       }
       if (result.data && result.data.session) {
-        showMessage("Account created. You are now signed in.");
+        showMessage("Compte créé. Vous êtes maintenant connecté.");
       } else {
-        showMessage("Account created. Check your email to confirm your address, then sign in.");
+        showMessage("Compte créé. Vérifiez votre e-mail pour confirmer votre adresse, puis connectez-vous.");
       }
       els.password.value = "";
     } catch (err) {
@@ -299,7 +299,7 @@
     if (problem) { showMessage(problem, true); return; }
 
     setBusy(true);
-    showMessage("Signing in...");
+    showMessage("Connexion en cours...");
     try {
       var result = await client.auth.signInWithPassword({ email: creds.email, password: creds.password });
       if (result.error) {
@@ -307,7 +307,7 @@
         return;
       }
       els.password.value = "";
-      showMessage("Signed in.");
+      showMessage("Connecté.");
     } catch (err) {
       showMessage(errorText(err), true);
     } finally {
@@ -318,13 +318,13 @@
   async function handleSignOut() {
     if (!client) return;
     setBusy(true);
-    showMessage("Signing out...");
+    showMessage("Déconnexion en cours...");
     try {
       var result = await client.auth.signOut();
       if (result && result.error) {
         showMessage(errorText(result.error), true);
       } else {
-        showMessage("Signed out.");
+        showMessage("Déconnecté.");
       }
     } catch (err) {
       showMessage(errorText(err), true);
@@ -334,10 +334,14 @@
   }
 
   async function startSessionTracking() {
-    // Register the listener before reading the session so no change is missed.
-    client.auth.onAuthStateChange(function (event, session) {
-      renderSessionState(session);
-    });
+    // Enregistre l'écouteur avant de lire la session pour ne manquer aucun changement.
+    try {
+      client.auth.onAuthStateChange(function (event, session) {
+        renderSessionState(session);
+      });
+    } catch (err) {
+      showMessage(errorText(err), true);
+    }
     try {
       var result = await client.auth.getSession();
       if (result.error) {
