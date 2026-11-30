@@ -536,6 +536,29 @@ mark.hl{background:var(--markor);color:var(--on-markor);border-radius:2px;box-sh
 .sit-lv:focus-within{outline:2px solid var(--gran);outline-offset:2px}
 .sit-lv-tools .btn{min-height:44px}
 #s-counts .chip{display:inline-flex;align-items:center;min-height:44px}
+/* Jeu « Word order » : groupes à placer dans l'ordre (boutons), puis onglet « Expressions » */
+.wo-progress{height:4px;margin-top:12px;border-radius:2px;background:var(--rule);overflow:hidden}
+.wo-progress i{display:block;height:100%;background:var(--gran);transition:width .2s ease}
+.wo-en{margin:6px 0 0;font:500 clamp(19px,5vw,24px)/1.35 var(--f-read);color:var(--blaeck);overflow-wrap:anywhere}
+.wo-slots,.wo-pool{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px;min-height:60px;margin-top:8px;padding:10px;border:1px dashed var(--rule-2);border-radius:10px;background:var(--surface)}
+.wo-empty{margin:0;font:400 14px/1.4 var(--f-read);color:var(--grafit)}
+.wo-chip{display:inline-flex;align-items:center;min-height:44px;max-width:100%;padding:8px 14px;border:1.5px solid var(--blaeck);border-radius:8px;background:var(--surface);color:var(--blaeck);font:600 17px/1.25 var(--f-read);text-align:left;overflow-wrap:anywhere;cursor:pointer;transition:background-color .15s ease,border-color .15s ease}
+.wo-chip:hover:not(:disabled){background:var(--hover)}
+.wo-chip:focus-visible{outline:3px solid var(--markor);outline-offset:2px}
+.wo-chip:disabled{cursor:default}
+.wo-chip.is-right,.wo-chip.is-right:hover{border-color:var(--ok);background:var(--band);box-shadow:inset 5px 0 0 var(--ok)}
+.wo-chip.is-wrong,.wo-chip.is-wrong:hover{border-color:var(--bad);background:var(--surface);box-shadow:inset 5px 0 0 var(--bad)}
+.ex-list{list-style:none;margin:6px 0 0;padding:0;border-top:1px solid var(--rule)}
+.ex-item{border-bottom:1px solid var(--rule)}
+.ex-item > details > summary{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;min-height:48px;padding:12px 28px 12px 0;cursor:pointer;list-style:none;font:700 18px/1.3 var(--f-read);color:var(--blaeck);overflow-wrap:anywhere}
+.ex-item > details > summary::-webkit-details-marker{display:none}
+.ex-item > details > summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font:400 22px/1 var(--f-sign);color:var(--grafit)}
+.ex-item > details[open] > summary::after{content:"\2212"}
+.ex-item > details > summary:focus-visible{outline:3px solid var(--markor);outline-offset:2px}
+.ex-body{display:grid;gap:6px;padding:0 0 14px;min-width:0}
+.ex-en{margin:0;font:400 16px/1.5 var(--f-read);color:var(--blaeck);overflow-wrap:anywhere}
+.ex-ex{margin:0;font:400 15px/1.5 var(--f-read);color:var(--grafit);overflow-wrap:anywhere}
+.ex-tag{font:400 12px/1.3 var(--f-type);color:var(--grafit)}
 
 /* =====================================================================
    TOASTS
@@ -561,6 +584,7 @@ mark.hl{background:var(--markor);color:var(--on-markor);border-radius:2px;box-sh
       <a href="#lecteurs" data-nav="lecteurs">Voices</a>
       <a href="#jeu" data-nav="jeu">Games</a>
       <a href="#conj" data-nav="conj">Conjugation</a>
+      <a href="#expr" data-nav="expr">Expressions</a>
       <a href="#prof" data-nav="prof">Tutor</a>
     </nav>
   </div>
@@ -725,7 +749,7 @@ function tokenize(text) {
 const DEFAULT_SETTINGS = { voices: { N: "", A: "", B: "", C: "" }, rates: {}, fontSize: 20, showTr: false };
 const S = { settings: structuredCloneSafe(DEFAULT_SETTINGS), settingsT: 0, progress: {}, words: {} };
 const UI = { level: "A1", type: "all", wSort: "recent", wLevel: "all", wQuery: "", quizFr: false, levelChosen: false, gLevel: "", gSource: "all", gCount: 10,
-  sitLevels: ["A1"], sitThemes: [], sitCount: "all", sitLang: "fr" };
+  sitLevels: ["A1"], sitThemes: [], sitCount: "all", sitLang: "fr", woLevel: "A1", exLevel: "A1", exHide: false };
 
 function structuredCloneSafe(o) { return JSON.parse(JSON.stringify(o)); }
 
@@ -878,6 +902,9 @@ const Persist = {
       if (lu.gSource === "all" || ID_RE.test(str(lu.gSource))) UI.gSource = lu.gSource;
       if ([10, 20, 30, 40, 50].includes(lu.gCount)) UI.gCount = lu.gCount;
       if (Array.isArray(lu.sitLevels)) UI.sitLevels = SITUATIONS_LEVELS.filter((lv) => lu.sitLevels.includes(lv));
+      if (LEVELS.includes(lu.woLevel)) UI.woLevel = lu.woLevel;
+      if (LEVELS.includes(lu.exLevel)) UI.exLevel = lu.exLevel;
+      UI.exHide = lu.exHide === true;
       // Themes are checkboxes: known keys only. A saved empty list (« Aucun ») stays empty.
       // Only an absent or non-array value gives all themes back; an older single choice (sitTheme: one key) is read as the same choice.
       const themeKeys = SITUATIONS_THEMES.map(([k]) => k);
@@ -1439,6 +1466,7 @@ function parseRoute(hash) {
   if (tok === "jeu") return { view: "jeu" };
   if (tok === "conj") return { view: "conj" };
   if (tok === "prof") return { view: "prof" };
+  if (tok === "expr") return { view: "expr" };
   return { view: "lib" };
 }
 function go(tok) {
@@ -1469,6 +1497,7 @@ function route(hash = location.hash) {
   else if (r.view === "lecteurs") { window.scrollTo(0, 0); renderVoices(); }
   else if (r.view === "conj") { window.scrollTo(0, 0); renderConjugations(); }
   else if (r.view === "prof") { window.scrollTo(0, 0); renderProf(); }
+  else if (r.view === "expr") { window.scrollTo(0, 0); renderExpressions(); }
   else if (r.view === "jeu") {
     window.scrollTo(0, 0);
     if (Game.status === "play" && !Game.tick) Game.tick = setInterval(paintGameClock, 1000);   // resume the clock of a game in progress
@@ -2676,8 +2705,9 @@ function stopGameClock() { clearInterval(Game.tick); Game.tick = 0; }
 function renderGame() {
   const root = viewRoot();
   const wrap = h("div", { class: "game" });
-  const pic = gameKind === "pic", listen = gameKind === "listen", situations = gameKind === "situations";
-  const intro = pic ? ["Imagen och ord · image and word", "One picture at a time: choose the Swedish word that names it among four options. The right word is read aloud."]
+  const pic = gameKind === "pic", listen = gameKind === "listen", situations = gameKind === "situations", order = gameKind === "order";
+  const intro = order ? ["Ordning · word order", "The English translation is shown. Put the grouped Swedish words back in order: tap a group to place it, tap a placed group to take it back, then Check."]
+    : pic ? ["Imagen och ord · image and word", "One picture at a time: choose the Swedish word that names it among four options. The right word is read aloud."]
     : listen ? ["Lyssna och välj · listen and choose", "A Swedish word is read aloud. Listen again as many times as you need, then tap the word you heard among four options."]
     : situations ? ["Situations · situations", "A scene and a request, in English or Swedish (setting “Situation language”): choose the Swedish sentence that fits among four options. Only one is right, in the style of the example."]
     : ["Para ihop · match the pairs", "Match each Swedish word to its translation: tap a word on the left (it is read aloud), then its translation on the right. Aim for as few mistakes as possible."];
@@ -2688,6 +2718,7 @@ function renderGame() {
   if (pic) { picRender(wrap); return; }
   if (listen) { listenRender(wrap); return; }
   if (situations) { situationsRender(wrap); return; }
+  if (order) { wordOrderRender(wrap); return; }
   if (Game.status === "play") { wrap.append(gameBoard()); paintGameBoard(); return; }
   if (Game.status === "done") { wrap.append(gameEnd()); return; }
 
@@ -3049,7 +3080,7 @@ document.addEventListener("keydown", onPicKeydown);
 /** Sub-choice of #jeu: switching game drops any game in progress (no timer keeps running). */
 function gameKindBar() {
   const bar = h("div", { class: "chips", role: "group", "aria-label": "Game type", id: "g-kind" });
-  for (const [k, label] of [["pairs", "Match the pairs"], ["pic", "Image and word"], ["listen", "Listen and choose"], ["situations", "Situations"]]) {
+  for (const [k, label] of [["pairs", "Match the pairs"], ["pic", "Image and word"], ["listen", "Listen and choose"], ["situations", "Situations"], ["order", "Word order"]]) {
     bar.append(h("button", { class: "chip", type: "button", "aria-pressed": String(gameKind === k), onclick: () => setGameKind(k) }, label));
   }
   return bar;
@@ -3064,9 +3095,11 @@ function setGameKind(k) {
   if (ListenGame.status === "play" || ListenGame.status === "loading") ListenGame.status = "setup";
   SituationsGame.run++;
   if (SituationsGame.status === "play" || SituationsGame.status === "loading") SituationsGame.status = "setup";
+  WordOrderGame.run++;
+  if (WordOrderGame.status === "play" || WordOrderGame.status === "loading") WordOrderGame.status = "setup";
   gameKind = k;
   renderGame();
-  const b = $(k === "pic" ? "#p-start" : k === "listen" ? "#l-start" : k === "situations" ? "#s-start" : "#g-source"); if (b) b.focus();
+  const b = $(k === "pic" ? "#p-start" : k === "listen" ? "#l-start" : k === "situations" ? "#s-start" : k === "order" ? "#wo-start" : "#g-source"); if (b) b.focus();
 }
 function picRender(wrap) {
   if (PicGame.status === "done") wrap.append(picEnd());
@@ -3976,6 +4009,334 @@ function situationsEndView() {
 /* =====================================================================
    14. TOASTS
    ===================================================================== */
+/* =====================================================================
+   WORD ORDER — jeu : une traduction en anglais, des groupes grammaticaux à remettre dans l'ordre suédois
+   data/word-order.json : { "A1": [ { id, sv, en, groups[] } ], … } ; les groupes reconstituent exactement « sv »
+   ===================================================================== */
+const WordOrder = { byLevel: null, promise: null };
+const WordOrderGame = { status: "setup", run: 0, level: "A1", deck: [], round: 0, score: 0, errors: 0,
+  pool: [], placed: [], checked: false, error: null };
+
+/** One usable entry, or null: the groups must rebuild the Swedish sentence exactly (checked again here). */
+function wordOrderOf(raw) {
+  if (!isObj(raw)) return null;
+  const sv = str(raw.sv).trim(), en = str(raw.en).trim();
+  if (!sv || !en || !Array.isArray(raw.groups)) return null;
+  const groups = raw.groups.map((g) => (typeof g === "string" ? g.trim() : ""));
+  if (groups.length < 2 || groups.some((g) => !g)) return null;
+  if (groups.join(" ") !== sv) return null;
+  return { id: str(raw.id), sv, en, groups };
+}
+/** Reads data/word-order.json once: { A1: [...], …, C2: [...] }. Malformed entries are skipped and counted in one console warning. */
+async function wordOrderFetch() {
+  const r = await fetch("data/word-order.json", { cache: "no-cache" });
+  if (!r.ok) throw new Error(`file data/word-order.json: error ${r.status}`);
+  const j = await r.json();
+  if (!isObj(j)) throw new Error("file data/word-order.json: unexpected format");
+  const byLevel = Object.fromEntries(LEVELS.map((lv) => [lv, []]));
+  let skipped = 0;
+  for (const lv of LEVELS) {
+    for (const raw of Array.isArray(j[lv]) ? j[lv] : []) {
+      const it = wordOrderOf(raw);
+      if (it) byLevel[lv].push(it); else skipped += 1;
+    }
+  }
+  if (skipped) { try { console.warn(`data/word-order.json: ${skipped} malformed entries discarded`); } catch { /* console indisponible */ } }
+  return byLevel;
+}
+/** Loads the file once. A failed read is not kept: the next attempt reads again. */
+function loadWordOrder() {
+  if (WordOrder.byLevel) return Promise.resolve(WordOrder.byLevel);
+  if (!WordOrder.promise) {
+    WordOrder.promise = wordOrderFetch().then(
+      (byLevel) => { WordOrder.byLevel = byLevel; return byLevel; },
+      (e) => { WordOrder.promise = null; throw e; });
+  }
+  return WordOrder.promise;
+}
+/** Opening the setup loads the file; a failure shows the error state (« Try again » goes back to the setup). */
+function wordOrderOpen() {
+  loadWordOrder().then(
+    () => { if (WordOrderGame.status === "setup") wordOrderRepaint(); },
+    (e) => {
+      if (WordOrderGame.status !== "setup") return;
+      Object.assign(WordOrderGame, { status: "error", error: e });
+      wordOrderRepaint();
+    });
+}
+/** Redraws the Word order view when it is on screen. */
+function wordOrderRepaint() {
+  if (App.view === "jeu" && gameKind === "order") renderGame();
+}
+/** Reads a sentence aloud. speechSynthesis may be absent or fail: the game never depends on it. */
+function wordOrderSpeak(text) {
+  try { speakOnce(text, null, 0.85); } catch { /* API absente ou en échec : la partie continue sans voix */ }
+}
+/** Starts a game on the chosen level: the sentences are played in file order, so the difficulty grows. */
+async function wordOrderStart() {
+  const run = ++WordOrderGame.run;
+  const level = UI.woLevel;
+  Object.assign(WordOrderGame, { status: "loading", level, deck: [], round: 0, score: 0, errors: 0, pool: [], placed: [], checked: false, error: null });
+  wordOrderRepaint();
+  let byLevel = null;
+  try {
+    byLevel = await loadWordOrder();
+  } catch (e) {
+    if (run !== WordOrderGame.run) return;
+    Object.assign(WordOrderGame, { status: "error", error: e });
+    wordOrderRepaint();
+    return;
+  }
+  if (run !== WordOrderGame.run) return;
+  const items = byLevel[level] || [];
+  if (!items.length) { WordOrderGame.status = "setup"; wordOrderRepaint(); return; }
+  Object.assign(WordOrderGame, { status: "play", deck: items.slice() });
+  wordOrderDeal();
+  wordOrderRepaint();
+  const b = $("#wo-pool .wo-chip"); if (b) b.focus();
+}
+/** Deals the current sentence: its groups in a random order (never the Swedish order when another one is possible). */
+function wordOrderDeal() {
+  const it = WordOrderGame.deck[WordOrderGame.round];
+  let order = shuffle(Array.from({ length: it.groups.length }, (_, i) => i));
+  for (let k = 0; k < 5 && order.every((v, i) => v === i); k++) order = shuffle(order.slice());
+  WordOrderGame.pool = order;
+  WordOrderGame.placed = [];
+  WordOrderGame.checked = false;
+}
+/** Moves a group from the pool to the end of the sentence. */
+function wordOrderPlace(poolPos) {
+  if (WordOrderGame.status !== "play" || WordOrderGame.checked) return;
+  const [i] = WordOrderGame.pool.splice(poolPos, 1);
+  WordOrderGame.placed.push(i);
+  wordOrderRepaint();
+  const b = document.getElementById(`wo-s-${i}`); if (b) b.focus();
+}
+/** Takes a placed group back to the pool. */
+function wordOrderUnplace(pos) {
+  if (WordOrderGame.status !== "play" || WordOrderGame.checked) return;
+  const [i] = WordOrderGame.placed.splice(pos, 1);
+  WordOrderGame.pool.push(i);
+  wordOrderRepaint();
+  const b = document.getElementById(`wo-p-${i}`); if (b) b.focus();
+}
+/** Gives every placed group back to the pool. */
+function wordOrderClear() {
+  if (WordOrderGame.status !== "play" || WordOrderGame.checked) return;
+  WordOrderGame.pool = WordOrderGame.pool.concat(WordOrderGame.placed);
+  WordOrderGame.placed = [];
+  wordOrderRepaint();
+  const b = $("#wo-pool .wo-chip"); if (b) b.focus();
+}
+/** Checks the order once all groups are placed: the group at each position must be the one that belongs there. */
+function wordOrderCheck() {
+  if (WordOrderGame.status !== "play" || WordOrderGame.checked || WordOrderGame.pool.length) return;
+  const ok = WordOrderGame.placed.every((g, pos) => g === pos);
+  WordOrderGame.checked = true;
+  if (ok) WordOrderGame.score++; else WordOrderGame.errors++;
+  wordOrderRepaint();
+  const b = document.getElementById("wo-next"); if (b) b.focus();
+}
+function wordOrderAdvance() {
+  if (WordOrderGame.status !== "play" || !WordOrderGame.checked) return;
+  if (WordOrderGame.round + 1 < WordOrderGame.deck.length) { WordOrderGame.round++; wordOrderDeal(); }
+  else WordOrderGame.status = "done";
+  wordOrderRepaint();
+  const b = WordOrderGame.status === "done" ? document.getElementById("wo-again") : $("#wo-pool .wo-chip");
+  if (b) b.focus();
+}
+
+function wordOrderRender(wrap) {
+  if (WordOrderGame.status === "play") wrap.append(wordOrderRound());
+  else if (WordOrderGame.status === "done") wrap.append(wordOrderEnd());
+  else if (WordOrderGame.status === "loading") wrap.append(h("p", { class: "label", "aria-busy": "true", text: "Loading sentences…" }));
+  else if (WordOrderGame.status === "error") {
+    wrap.append(errorState("The sentences could not be loaded.", WordOrderGame.error, () => { WordOrderGame.status = "setup"; renderGame(); }));
+  }
+  else wrap.append(wordOrderSetup());
+}
+/** Level choice (as in the other games) and the start button; the level's sentence count is shown once the file is read. */
+function wordOrderSetup() {
+  const byLevel = WordOrder.byLevel;
+  if (!byLevel && !WordOrder.promise) wordOrderOpen();
+  const lv = UI.woLevel;
+  const n = byLevel ? (byLevel[lv] || []).length : 0;
+  const chips = h("div", { class: "chips", role: "group", "aria-labelledby": "wo-lv-label" });
+  for (const l of LEVELS) {
+    const count = byLevel ? (byLevel[l] || []).length : null;
+    chips.append(h("button", { class: "chip", type: "button", "aria-pressed": String(l === lv), disabled: count === 0,
+      "aria-label": `${l} ${levelName(l)}`, onclick: () => { UI.woLevel = l; saveUI(); renderGame(); } }, l));
+  }
+  const note = !byLevel ? "Loading sentences…"
+    : n ? `${plural(n, "sentence", "sentences")} in this level.`
+    : `Sentences for level ${lv} are coming soon. Choose another level.`;
+  return h("section", { class: "g-setup", "aria-label": "Word order game settings" },
+    h("div", { class: "g-field" }, h("span", { class: "label", id: "wo-lv-label", text: "Level" }), chips),
+    h("div", { class: "g-go" },
+      h("button", { class: "btn primary", type: "button", id: "wo-start", disabled: !n, text: "Start the game", onclick: () => wordOrderStart() }),
+      h("span", { class: "typed muted", role: "status", text: note })));
+}
+/** The sentence on screen: English translation, the groups to place, Check, then Next with the correct sentence. */
+function wordOrderRound() {
+  const total = WordOrderGame.deck.length, it = WordOrderGame.deck[WordOrderGame.round];
+  const done = WordOrderGame.checked;
+  const ok = done && WordOrderGame.placed.every((g, pos) => g === pos);
+  const doneCount = WordOrderGame.round + (done ? 1 : 0);
+  const verdict = !done ? (WordOrderGame.pool.length ? "Tap the groups in the right order." : "All groups placed. Check the order.")
+    : ok ? "Right. The order is correct." : "Not quite. The correct order is shown below.";
+  const chip = (i, pos, placed) => {
+    const cls = ["wo-chip"];
+    if (placed && done) cls.push(pos === i ? "is-right" : "is-wrong");
+    return h("button", { class: cls.join(" "), type: "button", lang: "sv", id: placed ? `wo-s-${i}` : `wo-p-${i}`, disabled: done,
+      text: it.groups[i], onclick: () => (placed ? wordOrderUnplace(pos) : wordOrderPlace(pos)) });
+  };
+  return h("div", null,
+    h("div", { class: "g-bar" },
+      h("span", { class: "g-src", text: `Sentence ${WordOrderGame.round + 1} / ${total}` }),
+      h("span", { class: "g-count" },
+        h("span", null, "Score", h("b", { id: "wo-score", text: `${WordOrderGame.score}/${total}` })),
+        h("span", null, "Errors", h("b", { id: "wo-errors", text: String(WordOrderGame.errors) })))),
+    h("div", { class: "wo-progress", role: "progressbar", "aria-label": "Progress", "aria-valuemin": "0", "aria-valuemax": String(total), "aria-valuenow": String(doneCount) },
+      h("i", { style: `width:${((doneCount / total) * 100).toFixed(1)}%` })),
+    h("section", { class: "sit-card", "aria-label": "English translation" },
+      h("span", { class: "label", text: "Translation" }),
+      h("p", { class: "wo-en", lang: "en", text: it.en })),
+    h("p", { class: "g-msg" + (done && !ok ? " is-wrong" : ""), id: "wo-msg", role: "status", "aria-live": "polite", text: verdict }),
+    h("span", { class: "label", id: "wo-slots-label", text: "Your sentence" }),
+    h("div", { class: "wo-slots", role: "list", "aria-labelledby": "wo-slots-label" },
+      WordOrderGame.placed.length
+        ? WordOrderGame.placed.map((i, pos) => h("span", { role: "listitem", class: "wo-item" }, chip(i, pos, true)))
+        : h("p", { class: "wo-empty", text: "Tap a group below to place it here." })),
+    h("span", { class: "label", id: "wo-pool-label", text: "Groups" }),
+    h("div", { class: "wo-pool", role: "group", "aria-labelledby": "wo-pool-label" },
+      WordOrderGame.pool.length
+        ? WordOrderGame.pool.map((i, pos) => chip(i, pos, false))
+        : h("p", { class: "wo-empty", text: "No group left." })),
+    h("div", { class: "g-actions" },
+      done ? null : h("button", { class: "btn", type: "button", id: "wo-clear", disabled: !WordOrderGame.placed.length, text: "Clear", onclick: () => wordOrderClear() }),
+      done
+        ? h("button", { class: "btn primary", type: "button", id: "wo-next", text: WordOrderGame.round + 1 < total ? "Next" : "See result", onclick: () => wordOrderAdvance() })
+        : h("button", { class: "btn primary", type: "button", id: "wo-check", disabled: WordOrderGame.pool.length > 0, text: "Check", onclick: () => wordOrderCheck() })),
+    done ? wordOrderReveal(it) : null);
+}
+/** After Check: the correct sentence (« Listen » reads it aloud). */
+function wordOrderReveal(it) {
+  return h("section", { class: "sit-reveal", "aria-label": "Correct sentence" },
+    h("span", { class: "label", text: "Correct sentence" }),
+    h("p", { class: "sit-sv" }, h("span", { lang: "sv", text: it.sv }),
+      h("button", { class: "btn", type: "button", "aria-label": "Listen to the correct sentence", onclick: () => wordOrderSpeak(it.sv) }, icon("speaker"), "Listen")));
+}
+/** End of a level: the score, then play again or choose another level. */
+function wordOrderEnd() {
+  const total = WordOrderGame.deck.length;
+  return h("section", { class: "g-setup", "aria-label": "Result" },
+    h("div", { class: "g-field" },
+      h("span", { class: "label", text: `Level ${WordOrderGame.level} finished` }),
+      h("p", { class: "typed", text: `${WordOrderGame.score} of ${total} in the right order · ${plural(WordOrderGame.errors, "error", "errors")}` })),
+    h("div", { class: "g-go" },
+      h("button", { class: "btn primary", type: "button", id: "wo-again", text: "Play again", onclick: () => wordOrderStart() }),
+      h("button", { class: "btn", type: "button", text: "Choose a level", onclick: () => { WordOrderGame.status = "setup"; renderGame(); } })));
+}
+
+/* =====================================================================
+   EXPRESSIONS — onglet : expressions complètes (pas des mots isolés), par niveau, avec exemple
+   data/expressions.json : { "A1": [ { sv, en, example_sv, example_en } ], … }
+   ===================================================================== */
+const Expr = { items: null, promise: null, q: "" };
+
+/** One usable expression, or null: the four fields must be present. */
+function expressionOf(raw) {
+  if (!isObj(raw)) return null;
+  const sv = str(raw.sv).trim(), en = str(raw.en).trim(), exSv = str(raw.example_sv).trim(), exEn = str(raw.example_en).trim();
+  if (!sv || !en || !exSv || !exEn) return null;
+  return { sv, en, example_sv: exSv, example_en: exEn };
+}
+/** Reads data/expressions.json once, keyed by level. A failed read is not kept: the next attempt reads again. */
+function loadExpressions() {
+  if (Expr.items) return Promise.resolve(Expr.items);
+  if (!Expr.promise) {
+    Expr.promise = fetch("data/expressions.json", { cache: "no-cache" })
+      .then((r) => {
+        if (!r.ok) throw new Error(`file data/expressions.json: error ${r.status}`);
+        return r.json();
+      })
+      .then((j) => {
+        if (!isObj(j)) throw new Error("file data/expressions.json: unexpected format");
+        const items = {};
+        for (const lv of LEVELS) items[lv] = (Array.isArray(j[lv]) ? j[lv] : []).map(expressionOf).filter(Boolean);
+        Expr.items = items;
+        return items;
+      })
+      .catch((e) => { Expr.promise = null; throw e; });
+  }
+  return Expr.promise;
+}
+function renderExpressions() {
+  const root = viewRoot();
+  root.append(h("div", { class: "page-head" },
+    h("div", null, h("span", { class: "label", text: "Phrases · whole expressions in context" }), h("h1", { text: "Expressions" }),
+      h("p", { text: "Whole Swedish expressions, not single words, each with its meaning and an example. Hide the meanings to test yourself, then open an expression to check." }))));
+  const body = h("div", { id: "ex-body" });
+  root.append(body);
+  if (Expr.items) { paintExpressions(body); return; }
+  body.append(h("p", { class: "label", "aria-busy": "true", text: "Loading expressions…" }));
+  loadExpressions().then(() => {
+    if (App.view !== "expr" || !body.isConnected) return;
+    paintExpressions(body);
+  }).catch((e) => {
+    if (App.view !== "expr" || !body.isConnected) return;
+    body.replaceChildren(errorState("The expressions could not be loaded.", e, () => renderExpressions()));
+  });
+}
+function paintExpressions(body) {
+  body.replaceChildren(
+    h("div", { class: "w-tools" },
+      h("input", { class: "search", id: "ex-q", type: "search", placeholder: "Search an expression", value: Expr.q,
+        "aria-label": "Search an expression, its meaning or its example", autocomplete: "off",
+        oninput: (e) => { Expr.q = e.target.value; paintExpressionList(); } }),
+      h("span", { class: "typed muted", id: "ex-count", "aria-live": "polite" })),
+    h("div", { class: "chips conj-filter", id: "ex-levels", role: "group", "aria-label": "Level" },
+      LEVELS.map((lv) => h("button", { class: "chip", type: "button", "data-key": lv, "aria-pressed": String(lv === UI.exLevel),
+        onclick: () => { UI.exLevel = lv; saveUI(); pressChips($("#ex-levels"), lv); paintExpressionList(); } }, lv))),
+    h("label", { class: "switch", for: "ex-hide" },
+      h("input", { id: "ex-hide", type: "checkbox", checked: UI.exHide,
+        onchange: (e) => { UI.exHide = e.target.checked; saveUI(); paintExpressionList(); } }),
+      " Hide the meanings (open each expression to check)"),
+    h("div", { id: "ex-list" }));
+  paintExpressionList();
+}
+/** The list: the chosen level, or every level while a search is typed (the level is then shown on each row). */
+function paintExpressionList() {
+  const box = $("#ex-list");
+  if (!box || !Expr.items) return;
+  const qf = fold(Expr.q.trim());
+  const pool = qf
+    ? LEVELS.flatMap((lv) => Expr.items[lv].map((x) => ({ x, lv })))
+    : (Expr.items[UI.exLevel] || []).map((x) => ({ x, lv: UI.exLevel }));
+  const rows = pool.filter(({ x }) => !qf || fold([x.sv, x.en, x.example_sv, x.example_en].join(" ")).includes(qf));
+  const count = $("#ex-count");
+  if (count) count.textContent = qf ? plural(rows.length, "expression found", "expressions found") : plural(rows.length, "expression", "expressions");
+  box.replaceChildren();
+  if (!rows.length) {
+    box.append(h("p", { class: "empty-note", text: qf ? "No expression matches this search."
+      : `Expressions for level ${UI.exLevel} are coming soon. Choose another level.` }));
+    return;
+  }
+  box.append(h("ul", { class: "ex-list" }, rows.map(({ x, lv }) => expressionItem(x, qf ? lv : ""))));
+}
+/** One expression: the Swedish form is the summary; the meaning and the example open below it (open by default unless hidden). */
+function expressionItem(x, levelTag) {
+  return h("li", { class: "ex-item" },
+    h("details", { open: !UI.exHide },
+      h("summary", null,
+        h("span", { lang: "sv", text: x.sv }),
+        levelTag ? h("span", { class: "ex-tag", text: levelTag }) : null),
+      h("div", { class: "ex-body" },
+        h("p", { class: "ex-en", lang: "en", text: x.en }),
+        h("p", { class: "ex-ex", lang: "sv", text: x.example_sv }),
+        h("p", { class: "ex-ex", lang: "en", text: x.example_en }))));
+}
+
 function toast(msg, action) {
   const box = $("#toasts");
   const el = h("div", { class: "toast", role: "status" }, h("span", { text: msg }));

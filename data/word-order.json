@@ -1,0 +1,1996 @@
+{
+  "A1": [
+    {
+      "id": "A1-01",
+      "sv": "Jag heter Erik.",
+      "en": "My name is Erik.",
+      "groups": [
+        "Jag heter",
+        "Erik."
+      ]
+    },
+    {
+      "id": "A1-02",
+      "sv": "Har du en penna?",
+      "en": "Do you have a pen?",
+      "groups": [
+        "Har du",
+        "en penna?"
+      ]
+    },
+    {
+      "id": "A1-03",
+      "sv": "Kan du hjälpa mig?",
+      "en": "Can you help me?",
+      "groups": [
+        "Kan du",
+        "hjälpa mig?"
+      ]
+    },
+    {
+      "id": "A1-04",
+      "sv": "Var bor du?",
+      "en": "Where do you live?",
+      "groups": [
+        "Var",
+        "bor",
+        "du?"
+      ]
+    },
+    {
+      "id": "A1-05",
+      "sv": "Jag gillar te.",
+      "en": "I like tea.",
+      "groups": [
+        "Jag",
+        "gillar",
+        "te."
+      ]
+    },
+    {
+      "id": "A1-06",
+      "sv": "Jag läser en bok.",
+      "en": "I am reading a book.",
+      "groups": [
+        "Jag",
+        "läser",
+        "en bok."
+      ]
+    },
+    {
+      "id": "A1-07",
+      "sv": "Han gillar kaffe.",
+      "en": "He likes coffee.",
+      "groups": [
+        "Han",
+        "gillar",
+        "kaffe."
+      ]
+    },
+    {
+      "id": "A1-08",
+      "sv": "Vi är hemma idag.",
+      "en": "We are at home today.",
+      "groups": [
+        "Vi",
+        "är hemma",
+        "idag."
+      ]
+    },
+    {
+      "id": "A1-09",
+      "sv": "Min bror är lång.",
+      "en": "My brother is tall.",
+      "groups": [
+        "Min bror",
+        "är",
+        "lång."
+      ]
+    },
+    {
+      "id": "A1-10",
+      "sv": "Det är kallt idag.",
+      "en": "It is cold today.",
+      "groups": [
+        "Det är",
+        "kallt",
+        "idag."
+      ]
+    },
+    {
+      "id": "A1-11",
+      "sv": "Hon har en röd bil.",
+      "en": "She has a red car.",
+      "groups": [
+        "Hon",
+        "har",
+        "en röd bil."
+      ]
+    },
+    {
+      "id": "A1-12",
+      "sv": "Jag vill ha vatten.",
+      "en": "I want some water.",
+      "groups": [
+        "Jag",
+        "vill ha",
+        "vatten."
+      ]
+    },
+    {
+      "id": "A1-13",
+      "sv": "Jag bor i Stockholm.",
+      "en": "I live in Stockholm.",
+      "groups": [
+        "Jag",
+        "bor",
+        "i Stockholm."
+      ]
+    },
+    {
+      "id": "A1-14",
+      "sv": "Jag äter frukost nu.",
+      "en": "I am eating breakfast now.",
+      "groups": [
+        "Jag",
+        "äter frukost",
+        "nu."
+      ]
+    },
+    {
+      "id": "A1-15",
+      "sv": "Min syster heter Anna.",
+      "en": "My sister's name is Anna.",
+      "groups": [
+        "Min syster",
+        "heter",
+        "Anna."
+      ]
+    },
+    {
+      "id": "A1-16",
+      "sv": "Barnen leker i parken.",
+      "en": "The children are playing in the park.",
+      "groups": [
+        "Barnen",
+        "leker",
+        "i parken."
+      ]
+    },
+    {
+      "id": "A1-17",
+      "sv": "Katten sover i soffan.",
+      "en": "The cat is sleeping on the sofa.",
+      "groups": [
+        "Katten",
+        "sover",
+        "i soffan."
+      ]
+    },
+    {
+      "id": "A1-18",
+      "sv": "Det är tio grader ute.",
+      "en": "It is ten degrees outside.",
+      "groups": [
+        "Det är",
+        "tio grader",
+        "ute."
+      ]
+    },
+    {
+      "id": "A1-19",
+      "sv": "Kan du prata långsammare?",
+      "en": "Can you speak more slowly?",
+      "groups": [
+        "Kan du",
+        "prata",
+        "långsammare?"
+      ]
+    },
+    {
+      "id": "A1-20",
+      "sv": "Vi äter middag klockan sex.",
+      "en": "We eat dinner at six o'clock.",
+      "groups": [
+        "Vi",
+        "äter middag",
+        "klockan sex."
+      ]
+    },
+    {
+      "id": "A1-21",
+      "sv": "Mitt rum är stort och ljust.",
+      "en": "My room is big and bright.",
+      "groups": [
+        "Mitt rum",
+        "är",
+        "stort och ljust."
+      ]
+    },
+    {
+      "id": "A1-22",
+      "sv": "Vi åker till stan på lördag.",
+      "en": "We are going into town on Saturday.",
+      "groups": [
+        "Vi",
+        "åker till stan",
+        "på lördag."
+      ]
+    },
+    {
+      "id": "A1-23",
+      "sv": "Barnen går hem efter skolan.",
+      "en": "The children walk home after school.",
+      "groups": [
+        "Barnen",
+        "går hem",
+        "efter skolan."
+      ]
+    },
+    {
+      "id": "A1-24",
+      "sv": "Jag vill gärna ha en smörgås.",
+      "en": "I would really like a sandwich.",
+      "groups": [
+        "Jag",
+        "vill gärna ha",
+        "en smörgås."
+      ]
+    },
+    {
+      "id": "A1-25",
+      "sv": "Min mamma lagar mat varje dag.",
+      "en": "My mum cooks food every day.",
+      "groups": [
+        "Min mamma",
+        "lagar mat",
+        "varje dag."
+      ]
+    },
+    {
+      "id": "A1-26",
+      "sv": "Jag har inte tid idag.",
+      "en": "I do not have time today.",
+      "groups": [
+        "Jag",
+        "har inte",
+        "tid",
+        "idag."
+      ]
+    },
+    {
+      "id": "A1-27",
+      "sv": "Hon tar bussen till skolan.",
+      "en": "She takes the bus to school.",
+      "groups": [
+        "Hon",
+        "tar",
+        "bussen",
+        "till skolan."
+      ]
+    },
+    {
+      "id": "A1-28",
+      "sv": "Jag dricker kaffe varje morgon.",
+      "en": "I drink coffee every morning.",
+      "groups": [
+        "Jag",
+        "dricker",
+        "kaffe",
+        "varje morgon."
+      ]
+    },
+    {
+      "id": "A1-29",
+      "sv": "Vi tittar på en film på fredag.",
+      "en": "We are watching a film on Friday.",
+      "groups": [
+        "Vi",
+        "tittar på",
+        "en film",
+        "på fredag."
+      ]
+    },
+    {
+      "id": "A1-30",
+      "sv": "Igår köpte jag ett nytt paraply.",
+      "en": "Yesterday I bought a new umbrella.",
+      "groups": [
+        "Igår",
+        "köpte",
+        "jag",
+        "ett nytt paraply."
+      ]
+    },
+    {
+      "id": "A1-31",
+      "sv": "Den här boken är väldigt intressant.",
+      "en": "This book is very interesting.",
+      "groups": [
+        "Den här boken",
+        "är",
+        "väldigt",
+        "intressant."
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "id": "A2-01",
+      "sv": "Jag vet inte var han bor.",
+      "en": "I do not know where he lives.",
+      "groups": [
+        "Jag vet inte",
+        "var han bor."
+      ]
+    },
+    {
+      "id": "A2-02",
+      "sv": "Kan ni säga när tåget går?",
+      "en": "Can you tell me when the train leaves?",
+      "groups": [
+        "Kan ni säga",
+        "när tåget går?"
+      ]
+    },
+    {
+      "id": "A2-03",
+      "sv": "Ska vi ses på lördag?",
+      "en": "Shall we meet on Saturday?",
+      "groups": [
+        "Ska vi",
+        "ses",
+        "på lördag?"
+      ]
+    },
+    {
+      "id": "A2-04",
+      "sv": "Vi måste köpa nya skor.",
+      "en": "We have to buy new shoes.",
+      "groups": [
+        "Vi",
+        "måste köpa",
+        "nya skor."
+      ]
+    },
+    {
+      "id": "A2-05",
+      "sv": "Han sa att han var trött.",
+      "en": "He said that he was tired.",
+      "groups": [
+        "Han sa",
+        "att han var",
+        "trött."
+      ]
+    },
+    {
+      "id": "A2-06",
+      "sv": "Hon har redan ätit lunch.",
+      "en": "She has already had lunch.",
+      "groups": [
+        "Hon har",
+        "redan",
+        "ätit lunch."
+      ]
+    },
+    {
+      "id": "A2-07",
+      "sv": "Jag hoppas att du mår bra.",
+      "en": "I hope you are well.",
+      "groups": [
+        "Jag hoppas",
+        "att du",
+        "mår bra."
+      ]
+    },
+    {
+      "id": "A2-08",
+      "sv": "Vi har bott här sedan 2019.",
+      "en": "We have lived here since 2019.",
+      "groups": [
+        "Vi har",
+        "bott här",
+        "sedan 2019."
+      ]
+    },
+    {
+      "id": "A2-09",
+      "sv": "Han har aldrig varit i Norge.",
+      "en": "He has never been to Norway.",
+      "groups": [
+        "Han har",
+        "aldrig varit",
+        "i Norge."
+      ]
+    },
+    {
+      "id": "A2-10",
+      "sv": "Hon kunde inte komma på mötet.",
+      "en": "She could not come to the meeting.",
+      "groups": [
+        "Hon",
+        "kunde inte komma",
+        "på mötet."
+      ]
+    },
+    {
+      "id": "A2-11",
+      "sv": "Vi måste byta tåg i Stockholm.",
+      "en": "We have to change trains in Stockholm.",
+      "groups": [
+        "Vi måste",
+        "byta tåg",
+        "i Stockholm."
+      ]
+    },
+    {
+      "id": "A2-12",
+      "sv": "Tåget gick tidigare än vanligt.",
+      "en": "The train left earlier than usual.",
+      "groups": [
+        "Tåget",
+        "gick",
+        "tidigare än vanligt."
+      ]
+    },
+    {
+      "id": "A2-13",
+      "sv": "Jag tycker att språket är svårt.",
+      "en": "I think the language is difficult.",
+      "groups": [
+        "Jag tycker",
+        "att språket",
+        "är svårt."
+      ]
+    },
+    {
+      "id": "A2-14",
+      "sv": "Jag trodde att affären var öppen.",
+      "en": "I thought the shop was open.",
+      "groups": [
+        "Jag trodde",
+        "att affären",
+        "var öppen."
+      ]
+    },
+    {
+      "id": "A2-15",
+      "sv": "Min dotter är äldre än sin kusin.",
+      "en": "My daughter is older than her cousin.",
+      "groups": [
+        "Min dotter",
+        "är äldre än",
+        "sin kusin."
+      ]
+    },
+    {
+      "id": "A2-16",
+      "sv": "Mina föräldrar brukade bo i Malmö.",
+      "en": "My parents used to live in Malmö.",
+      "groups": [
+        "Mina föräldrar",
+        "brukade bo",
+        "i Malmö."
+      ]
+    },
+    {
+      "id": "A2-17",
+      "sv": "Kan du berätta var bussen stannar?",
+      "en": "Can you tell me where the bus stops?",
+      "groups": [
+        "Kan du",
+        "berätta",
+        "var bussen stannar?"
+      ]
+    },
+    {
+      "id": "A2-18",
+      "sv": "Mina grannar har precis flyttat in.",
+      "en": "My neighbours have just moved in.",
+      "groups": [
+        "Mina grannar",
+        "har precis",
+        "flyttat in."
+      ]
+    },
+    {
+      "id": "A2-19",
+      "sv": "Det regnade mer i år än förra året.",
+      "en": "It rained more this year than last year.",
+      "groups": [
+        "Det regnade",
+        "mer i år",
+        "än förra året."
+      ]
+    },
+    {
+      "id": "A2-20",
+      "sv": "Vi har bestämt att flytta till Malmö.",
+      "en": "We have decided to move to Malmö.",
+      "groups": [
+        "Vi har bestämt",
+        "att flytta",
+        "till Malmö."
+      ]
+    },
+    {
+      "id": "A2-21",
+      "sv": "Vi tänker åka till Kiruna nästa sommar.",
+      "en": "We are planning to go to Kiruna next summer.",
+      "groups": [
+        "Vi tänker",
+        "åka till Kiruna",
+        "nästa sommar."
+      ]
+    },
+    {
+      "id": "A2-22",
+      "sv": "Klockan är redan tio, så vi måste skynda oss.",
+      "en": "It is already ten o'clock, so we have to hurry.",
+      "groups": [
+        "Klockan är redan tio,",
+        "så vi måste",
+        "skynda oss."
+      ]
+    },
+    {
+      "id": "A2-23",
+      "sv": "Igår regnade det hela dagen.",
+      "en": "Yesterday it rained all day.",
+      "groups": [
+        "Igår",
+        "regnade",
+        "det",
+        "hela dagen."
+      ]
+    },
+    {
+      "id": "A2-24",
+      "sv": "Om det regnar stannar vi hemma.",
+      "en": "If it rains, we will stay home.",
+      "groups": [
+        "Om det regnar",
+        "stannar",
+        "vi",
+        "hemma."
+      ]
+    },
+    {
+      "id": "A2-25",
+      "sv": "Efter lunchen gick vi en promenad.",
+      "en": "After lunch we went for a walk.",
+      "groups": [
+        "Efter lunchen",
+        "gick",
+        "vi",
+        "en promenad."
+      ]
+    },
+    {
+      "id": "A2-26",
+      "sv": "Jag har varit i Göteborg två gånger.",
+      "en": "I have been to Gothenburg twice.",
+      "groups": [
+        "Jag",
+        "har varit",
+        "i Göteborg",
+        "två gånger."
+      ]
+    },
+    {
+      "id": "A2-27",
+      "sv": "När det snöar blir det mycket trafik.",
+      "en": "When it snows, there is a lot of traffic.",
+      "groups": [
+        "När det snöar",
+        "blir",
+        "det",
+        "mycket trafik."
+      ]
+    },
+    {
+      "id": "A2-28",
+      "sv": "Om du vill kan jag hjälpa dig imorgon.",
+      "en": "If you like, I can help you tomorrow.",
+      "groups": [
+        "Om du vill",
+        "kan jag",
+        "hjälpa dig",
+        "imorgon."
+      ]
+    },
+    {
+      "id": "A2-29",
+      "sv": "Eftersom jag var sjuk stannade jag hemma.",
+      "en": "Because I was ill, I stayed at home.",
+      "groups": [
+        "Eftersom jag var sjuk",
+        "stannade",
+        "jag",
+        "hemma."
+      ]
+    },
+    {
+      "id": "A2-30",
+      "sv": "Efter att ha duschat gick han och lade sig.",
+      "en": "After showering, he went to bed.",
+      "groups": [
+        "Efter att ha duschat",
+        "gick",
+        "han",
+        "och lade sig."
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "id": "B1-01",
+      "sv": "Bussen stannade mitt i en stor backe.",
+      "en": "The bus stopped halfway up a big hill.",
+      "groups": [
+        "Bussen",
+        "stannade",
+        "mitt i en stor backe."
+      ]
+    },
+    {
+      "id": "B1-02",
+      "sv": "Skulle ni kunna hjälpa oss med flytten?",
+      "en": "Could you help us with the move?",
+      "groups": [
+        "Skulle ni kunna",
+        "hjälpa oss",
+        "med flytten?"
+      ]
+    },
+    {
+      "id": "B1-03",
+      "sv": "Det kändes konstigt att vara hemma igen.",
+      "en": "It felt strange to be home again.",
+      "groups": [
+        "Det kändes",
+        "konstigt",
+        "att vara hemma igen."
+      ]
+    },
+    {
+      "id": "B1-04",
+      "sv": "Jag skulle gärna vilja veta vad som hände.",
+      "en": "I would very much like to know what happened.",
+      "groups": [
+        "Jag skulle gärna",
+        "vilja veta",
+        "vad som hände."
+      ]
+    },
+    {
+      "id": "B1-05",
+      "sv": "Vi skulle ha gått tidigare om vi hade vetat.",
+      "en": "We should have left earlier if we had known.",
+      "groups": [
+        "Vi skulle ha gått",
+        "tidigare",
+        "om vi hade vetat."
+      ]
+    },
+    {
+      "id": "B1-06",
+      "sv": "Det är något som jag verkligen måste fundera på.",
+      "en": "This is something I really have to think about.",
+      "groups": [
+        "Det är något",
+        "som jag verkligen",
+        "måste fundera på."
+      ]
+    },
+    {
+      "id": "B1-07",
+      "sv": "Han har lovat att komma tillbaka innan midsommar.",
+      "en": "He has promised to come back before midsummer.",
+      "groups": [
+        "Han har lovat",
+        "att komma tillbaka",
+        "innan midsommar."
+      ]
+    },
+    {
+      "id": "B1-08",
+      "sv": "Hon kunde inte förstå varför ingen lyssnade på henne.",
+      "en": "She could not understand why nobody listened to her.",
+      "groups": [
+        "Hon kunde inte förstå",
+        "varför ingen",
+        "lyssnade på henne."
+      ]
+    },
+    {
+      "id": "B1-09",
+      "sv": "Jag tror inte att han kommer idag.",
+      "en": "I don't think he is coming today.",
+      "groups": [
+        "Jag tror inte",
+        "att han",
+        "kommer",
+        "idag."
+      ]
+    },
+    {
+      "id": "B1-10",
+      "sv": "Hon sa att hon skulle ringa senare.",
+      "en": "She said she would call later.",
+      "groups": [
+        "Hon sa",
+        "att hon",
+        "skulle ringa",
+        "senare."
+      ]
+    },
+    {
+      "id": "B1-11",
+      "sv": "Jag har aldrig sett en så vacker plats.",
+      "en": "I have never seen such a beautiful place.",
+      "groups": [
+        "Jag har",
+        "aldrig",
+        "sett",
+        "en så vacker plats."
+      ]
+    },
+    {
+      "id": "B1-12",
+      "sv": "Om vi hinner ska vi också besöka museet.",
+      "en": "If we have time, we will also visit the museum.",
+      "groups": [
+        "Om vi hinner",
+        "ska vi",
+        "också",
+        "besöka museet."
+      ]
+    },
+    {
+      "id": "B1-13",
+      "sv": "Eftersom bussen var försenad kom vi sent.",
+      "en": "Because the bus was late, we arrived late.",
+      "groups": [
+        "Eftersom bussen var försenad",
+        "kom",
+        "vi",
+        "sent."
+      ]
+    },
+    {
+      "id": "B1-14",
+      "sv": "Han visste inte vart de hade tagit vägen.",
+      "en": "He did not know where they had gone.",
+      "groups": [
+        "Han visste inte",
+        "vart de",
+        "hade tagit",
+        "vägen."
+      ]
+    },
+    {
+      "id": "B1-15",
+      "sv": "Det har gått många år sedan vi sågs sist.",
+      "en": "Many years have passed since we last met.",
+      "groups": [
+        "Det har gått",
+        "många år",
+        "sedan vi",
+        "sågs sist."
+      ]
+    },
+    {
+      "id": "B1-16",
+      "sv": "Det är viktigt att man sover tillräckligt.",
+      "en": "It is important to get enough sleep.",
+      "groups": [
+        "Det är viktigt",
+        "att man",
+        "sover",
+        "tillräckligt."
+      ]
+    },
+    {
+      "id": "B1-17",
+      "sv": "Det finns många sätt att lära sig ett språk.",
+      "en": "There are many ways to learn a language.",
+      "groups": [
+        "Det finns",
+        "många sätt",
+        "att lära sig",
+        "ett språk."
+      ]
+    },
+    {
+      "id": "B1-18",
+      "sv": "Trots att det var kallt badade barnen i sjön.",
+      "en": "Although it was cold, the children swam in the lake.",
+      "groups": [
+        "Trots att det var kallt",
+        "badade",
+        "barnen",
+        "i sjön."
+      ]
+    },
+    {
+      "id": "B1-19",
+      "sv": "Om jag hade pengar skulle jag resa till Japan.",
+      "en": "If I had money, I would travel to Japan.",
+      "groups": [
+        "Om jag hade pengar",
+        "skulle jag",
+        "resa",
+        "till Japan."
+      ]
+    },
+    {
+      "id": "B1-20",
+      "sv": "Vi har inte bestämt ännu vilken väg vi ska ta.",
+      "en": "We have not yet decided which route to take.",
+      "groups": [
+        "Vi har inte",
+        "bestämt ännu",
+        "vilken väg",
+        "vi ska ta."
+      ]
+    },
+    {
+      "id": "B1-21",
+      "sv": "Trots att vi var trötta fortsatte vi att dansa.",
+      "en": "Even though we were tired, we kept dancing.",
+      "groups": [
+        "Trots att vi var trötta",
+        "fortsatte",
+        "vi",
+        "att dansa."
+      ]
+    },
+    {
+      "id": "B1-22",
+      "sv": "Eftersom det var så mörkt såg vi knappt skyltarna.",
+      "en": "Because it was so dark, we could barely see the signs.",
+      "groups": [
+        "Eftersom det var så mörkt",
+        "såg vi",
+        "knappt",
+        "skyltarna."
+      ]
+    },
+    {
+      "id": "B1-23",
+      "sv": "Jag fick ett brev där det stod att jag hade vunnit.",
+      "en": "I got a letter saying that I had won.",
+      "groups": [
+        "Jag fick",
+        "ett brev",
+        "där det stod",
+        "att jag hade vunnit."
+      ]
+    },
+    {
+      "id": "B1-24",
+      "sv": "Flickorna, som kom från Göteborg, var mycket trötta.",
+      "en": "The girls, who came from Gothenburg, were very tired.",
+      "groups": [
+        "Flickorna,",
+        "som kom från Göteborg,",
+        "var mycket",
+        "trötta."
+      ]
+    },
+    {
+      "id": "B1-25",
+      "sv": "Han skrev ner adressen så att vi inte skulle glömma den.",
+      "en": "He wrote down the address so that we would not forget it.",
+      "groups": [
+        "Han skrev ner adressen",
+        "så att vi",
+        "inte skulle glömma",
+        "den."
+      ]
+    },
+    {
+      "id": "B1-26",
+      "sv": "Hon vill helst bo nära havet, men hon har inte råd med det.",
+      "en": "She would prefer to live near the sea, but she cannot afford it.",
+      "groups": [
+        "Hon vill helst bo",
+        "nära havet,",
+        "men hon har inte",
+        "råd med det."
+      ]
+    },
+    {
+      "id": "B1-27",
+      "sv": "Hon arbetar på sjukhuset sedan hon blev klar med utbildningen.",
+      "en": "She has worked at the hospital since she finished her training.",
+      "groups": [
+        "Hon arbetar",
+        "på sjukhuset",
+        "sedan hon blev klar",
+        "med utbildningen."
+      ]
+    },
+    {
+      "id": "B1-28",
+      "sv": "När jag kom hem hade barnen redan somnat.",
+      "en": "When I got home, the children had already fallen asleep.",
+      "groups": [
+        "När jag kom hem",
+        "hade",
+        "barnen",
+        "redan",
+        "somnat."
+      ]
+    },
+    {
+      "id": "B1-29",
+      "sv": "Trots regnet bestämde vi oss för att gå ut.",
+      "en": "Despite the rain, we decided to go out.",
+      "groups": [
+        "Trots regnet",
+        "bestämde",
+        "vi",
+        "oss",
+        "för att gå ut."
+      ]
+    },
+    {
+      "id": "B1-30",
+      "sv": "Min bror, som bor i Umeå, kommer på besök nästa vecka.",
+      "en": "My brother, who lives in Umeå, is visiting next week.",
+      "groups": [
+        "Min bror,",
+        "som bor i Umeå,",
+        "kommer",
+        "på besök",
+        "nästa vecka."
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "id": "B2-01",
+      "sv": "Han lät sig inte övertygas, hur mycket vi än försökte.",
+      "en": "He did not let himself be convinced, however much we tried.",
+      "groups": [
+        "Han lät sig inte övertygas,",
+        "hur mycket vi än försökte."
+      ]
+    },
+    {
+      "id": "B2-02",
+      "sv": "Ju mer man övar, desto lättare blir det.",
+      "en": "The more you practise, the easier it gets.",
+      "groups": [
+        "Ju mer man övar,",
+        "desto lättare",
+        "blir det."
+      ]
+    },
+    {
+      "id": "B2-03",
+      "sv": "Det vore önskvärt att alla deltog i mötet.",
+      "en": "It would be desirable for everyone to take part in the meeting.",
+      "groups": [
+        "Det vore önskvärt",
+        "att alla deltog",
+        "i mötet."
+      ]
+    },
+    {
+      "id": "B2-04",
+      "sv": "Han har tvingats betala böter för sitt slarv.",
+      "en": "He has been forced to pay fines for his carelessness.",
+      "groups": [
+        "Han har tvingats",
+        "betala böter",
+        "för sitt slarv."
+      ]
+    },
+    {
+      "id": "B2-05",
+      "sv": "Frågan kvarstår: vem ska betala för reparationerna?",
+      "en": "The question remains: who is going to pay for the repairs?",
+      "groups": [
+        "Frågan kvarstår:",
+        "vem ska betala",
+        "för reparationerna?"
+      ]
+    },
+    {
+      "id": "B2-06",
+      "sv": "Hur reformen än utformas kommer den att möta motstånd.",
+      "en": "However the reform is designed, it will meet resistance.",
+      "groups": [
+        "Hur reformen än utformas",
+        "kommer den att",
+        "möta motstånd."
+      ]
+    },
+    {
+      "id": "B2-07",
+      "sv": "Hade jag vetat det tidigare, hade jag agerat annorlunda.",
+      "en": "Had I known it earlier, I would have acted differently.",
+      "groups": [
+        "Hade jag vetat det tidigare,",
+        "hade jag agerat",
+        "annorlunda."
+      ]
+    },
+    {
+      "id": "B2-08",
+      "sv": "Man bör vara försiktig med att dra slutsatser från så få uppgifter.",
+      "en": "One should be careful about drawing conclusions from so little information.",
+      "groups": [
+        "Man bör vara försiktig",
+        "med att dra slutsatser",
+        "från så få uppgifter."
+      ]
+    },
+    {
+      "id": "B2-09",
+      "sv": "Företaget har fått kritik för sina metoder.",
+      "en": "The company has been criticised for its methods.",
+      "groups": [
+        "Företaget",
+        "har fått",
+        "kritik",
+        "för sina metoder."
+      ]
+    },
+    {
+      "id": "B2-10",
+      "sv": "Boken har översatts till över trettio språk.",
+      "en": "The book has been translated into more than thirty languages.",
+      "groups": [
+        "Boken",
+        "har",
+        "översatts",
+        "till över trettio språk."
+      ]
+    },
+    {
+      "id": "B2-11",
+      "sv": "Det är inte helt klart vad som orsakade olyckan.",
+      "en": "It is not entirely clear what caused the accident.",
+      "groups": [
+        "Det är inte",
+        "helt klart",
+        "vad som orsakade",
+        "olyckan."
+      ]
+    },
+    {
+      "id": "B2-12",
+      "sv": "Hon har tagit sig an uppgiften med stor entusiasm.",
+      "en": "She has taken on the task with great enthusiasm.",
+      "groups": [
+        "Hon har",
+        "tagit sig an",
+        "uppgiften",
+        "med stor entusiasm."
+      ]
+    },
+    {
+      "id": "B2-13",
+      "sv": "Vi kunde inte låta bli att skratta åt hans historia.",
+      "en": "We could not help laughing at his story.",
+      "groups": [
+        "Vi kunde inte",
+        "låta bli",
+        "att skratta",
+        "åt hans historia."
+      ]
+    },
+    {
+      "id": "B2-14",
+      "sv": "Ingen hade väntat sig att valet skulle bli så jämnt.",
+      "en": "Nobody had expected the election to be so close.",
+      "groups": [
+        "Ingen hade väntat sig",
+        "att valet",
+        "skulle bli",
+        "så jämnt."
+      ]
+    },
+    {
+      "id": "B2-15",
+      "sv": "Hon var den enda i klassen som vågade ställa en fråga.",
+      "en": "She was the only one in the class who dared to ask a question.",
+      "groups": [
+        "Hon var",
+        "den enda i klassen",
+        "som vågade ställa",
+        "en fråga."
+      ]
+    },
+    {
+      "id": "B2-16",
+      "sv": "Trots den dåliga prognosen beslutade läkaren att vänta.",
+      "en": "Despite the poor forecast, the doctor decided to wait.",
+      "groups": [
+        "Trots den dåliga prognosen",
+        "beslutade",
+        "läkaren",
+        "att vänta."
+      ]
+    },
+    {
+      "id": "B2-17",
+      "sv": "Det var inte förrän i efterhand som vi förstod allvaret.",
+      "en": "It was only in hindsight that we understood the seriousness.",
+      "groups": [
+        "Det var inte",
+        "förrän i efterhand",
+        "som vi förstod",
+        "allvaret."
+      ]
+    },
+    {
+      "id": "B2-18",
+      "sv": "Gruppen kommer att presentera sina resultat nästa vecka.",
+      "en": "The group will present its results next week.",
+      "groups": [
+        "Gruppen",
+        "kommer att presentera",
+        "sina resultat",
+        "nästa vecka."
+      ]
+    },
+    {
+      "id": "B2-19",
+      "sv": "Hade vi vetat om förseningen, hade vi tagit en annan väg.",
+      "en": "Had we known about the delay, we would have taken another route.",
+      "groups": [
+        "Hade vi vetat",
+        "om förseningen,",
+        "hade vi tagit",
+        "en annan väg."
+      ]
+    },
+    {
+      "id": "B2-20",
+      "sv": "Läkaren menade att patienten borde få vila en vecka till.",
+      "en": "The doctor said the patient should rest for another week.",
+      "groups": [
+        "Läkaren menade",
+        "att patienten borde",
+        "få vila",
+        "en vecka till."
+      ]
+    },
+    {
+      "id": "B2-21",
+      "sv": "Trots sin ungdom har hon redan hunnit skriva tre romaner.",
+      "en": "Despite her youth, she has already managed to write three novels.",
+      "groups": [
+        "Trots sin ungdom",
+        "har hon redan",
+        "hunnit skriva",
+        "tre romaner."
+      ]
+    },
+    {
+      "id": "B2-22",
+      "sv": "Skillnaden mellan de två partierna är större än många tror.",
+      "en": "The difference between the two parties is greater than many think.",
+      "groups": [
+        "Skillnaden",
+        "mellan de två partierna",
+        "är större",
+        "än många tror."
+      ]
+    },
+    {
+      "id": "B2-23",
+      "sv": "Han erkände att han hade tagit fel beslut i den situationen.",
+      "en": "He admitted that he had made the wrong decision in that situation.",
+      "groups": [
+        "Han erkände",
+        "att han hade tagit",
+        "fel beslut",
+        "i den situationen."
+      ]
+    },
+    {
+      "id": "B2-24",
+      "sv": "Projektet kom aldrig igång på grund av bristande finansiering.",
+      "en": "The project never got started because of a lack of funding.",
+      "groups": [
+        "Projektet",
+        "kom aldrig igång",
+        "på grund av",
+        "bristande finansiering."
+      ]
+    },
+    {
+      "id": "B2-25",
+      "sv": "Under de senaste åren har arbetsmarknaden förändrats i grunden.",
+      "en": "In recent years the labour market has changed fundamentally.",
+      "groups": [
+        "Under de senaste åren",
+        "har arbetsmarknaden",
+        "förändrats",
+        "i grunden."
+      ]
+    },
+    {
+      "id": "B2-26",
+      "sv": "Om man inte sköter sin hälsa kan konsekvenserna bli allvarliga.",
+      "en": "If you do not look after your health, the consequences can become serious.",
+      "groups": [
+        "Om man inte sköter sin hälsa",
+        "kan",
+        "konsekvenserna",
+        "bli allvarliga."
+      ]
+    },
+    {
+      "id": "B2-27",
+      "sv": "Det är tveksamt om förslaget över huvud taget går att genomföra.",
+      "en": "It is doubtful whether the proposal can be carried out at all.",
+      "groups": [
+        "Det är tveksamt",
+        "om förslaget",
+        "över huvud taget",
+        "går att genomföra."
+      ]
+    },
+    {
+      "id": "B2-28",
+      "sv": "Trots de ekonomiska svårigheterna lyckades kommunen bygga en ny skola.",
+      "en": "Despite the financial difficulties, the municipality managed to build a new school.",
+      "groups": [
+        "Trots de ekonomiska svårigheterna",
+        "lyckades kommunen",
+        "bygga",
+        "en ny skola."
+      ]
+    },
+    {
+      "id": "B2-29",
+      "sv": "Det var först när vi flyttade som vi förstod hur mycket vi saknade staden.",
+      "en": "It was only when we moved that we understood how much we missed the city.",
+      "groups": [
+        "Det var först när vi flyttade",
+        "som vi förstod",
+        "hur mycket vi saknade",
+        "staden."
+      ]
+    },
+    {
+      "id": "B2-30",
+      "sv": "Enligt uppgifterna från myndigheten har antalet ansökningar ökat kraftigt.",
+      "en": "According to the authority's figures, the number of applications has risen sharply.",
+      "groups": [
+        "Enligt uppgifterna från myndigheten",
+        "har",
+        "antalet ansökningar",
+        "ökat kraftigt."
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "id": "C1-01",
+      "sv": "Det är mot bakgrund av dessa händelser som utredningen bör bedömas.",
+      "en": "It is against the background of these events that the inquiry should be assessed.",
+      "groups": [
+        "Det är mot bakgrund",
+        "av dessa händelser",
+        "som utredningen",
+        "bör bedömas."
+      ]
+    },
+    {
+      "id": "C1-02",
+      "sv": "Oavsett vilket beslut regeringen fattar kommer kritiken att fortsätta.",
+      "en": "Whatever decision the government makes, the criticism will continue.",
+      "groups": [
+        "Oavsett vilket beslut",
+        "regeringen fattar",
+        "kommer kritiken",
+        "att fortsätta."
+      ]
+    },
+    {
+      "id": "C1-03",
+      "sv": "Den som har makt har också ett större ansvar för att använda den rätt.",
+      "en": "Those who hold power also have a greater responsibility to use it rightly.",
+      "groups": [
+        "Den som har makt",
+        "har också",
+        "ett större ansvar",
+        "för att använda den rätt."
+      ]
+    },
+    {
+      "id": "C1-04",
+      "sv": "Under den period då rättegången pågick var nyhetsflödet närmast oöverskådligt.",
+      "en": "During the period when the trial was ongoing, the flow of news was almost impossible to keep track of.",
+      "groups": [
+        "Under den period",
+        "då rättegången pågick",
+        "var nyhetsflödet",
+        "närmast oöverskådligt."
+      ]
+    },
+    {
+      "id": "C1-05",
+      "sv": "Hon insåg snabbt att hennes första tolkning av texten hade varit alltför snäv.",
+      "en": "She quickly realised that her first interpretation of the text had been far too narrow.",
+      "groups": [
+        "Hon insåg snabbt",
+        "att hennes första tolkning",
+        "av texten",
+        "hade varit alltför snäv."
+      ]
+    },
+    {
+      "id": "C1-06",
+      "sv": "Vi får inte glömma att det är människorna som bär ansvaret för sina handlingar.",
+      "en": "We must not forget that it is people who bear responsibility for their actions.",
+      "groups": [
+        "Vi får inte glömma",
+        "att det är människorna",
+        "som bär ansvaret",
+        "för sina handlingar."
+      ]
+    },
+    {
+      "id": "C1-07",
+      "sv": "Ingen kan säkert veta vilka långsiktiga följder den nya tekniken kommer att få.",
+      "en": "No one can know for certain what long-term consequences the new technology will have.",
+      "groups": [
+        "Ingen kan säkert veta",
+        "vilka långsiktiga följder",
+        "den nya tekniken",
+        "kommer att få."
+      ]
+    },
+    {
+      "id": "C1-08",
+      "sv": "Vilka slutsatser man än drar av studien står det klart att resultaten är osäkra.",
+      "en": "Whatever conclusions one draws from the study, it is clear that the results are uncertain.",
+      "groups": [
+        "Vilka slutsatser man än drar",
+        "av studien",
+        "står det klart",
+        "att resultaten är osäkra."
+      ]
+    },
+    {
+      "id": "C1-09",
+      "sv": "Ju noggrannare man granskar underlaget, desto mindre säker blir man på slutsatsen.",
+      "en": "The more carefully one examines the evidence, the less sure one becomes of the conclusion.",
+      "groups": [
+        "Ju noggrannare man granskar underlaget,",
+        "desto mindre säker",
+        "blir man",
+        "på slutsatsen."
+      ]
+    },
+    {
+      "id": "C1-10",
+      "sv": "Inte ens de mest erfarna forskarna kunde förutse hur snabbt utvecklingen skulle gå.",
+      "en": "Not even the most experienced researchers could foresee how quickly the development would proceed.",
+      "groups": [
+        "Inte ens de mest erfarna forskarna",
+        "kunde förutse",
+        "hur snabbt",
+        "utvecklingen skulle gå."
+      ]
+    },
+    {
+      "id": "C1-11",
+      "sv": "Vare sig man håller med eller inte, måste man erkänna att argumentet är välgrundat.",
+      "en": "Whether or not one agrees, one must admit that the argument is well founded.",
+      "groups": [
+        "Vare sig man håller med",
+        "eller inte,",
+        "måste man erkänna",
+        "att argumentet är välgrundat."
+      ]
+    },
+    {
+      "id": "C1-12",
+      "sv": "Ju längre debatten pågick, desto tydligare blev det att parterna aldrig skulle enas.",
+      "en": "The longer the debate went on, the clearer it became that the parties would never agree.",
+      "groups": [
+        "Ju längre debatten pågick,",
+        "desto tydligare",
+        "blev det",
+        "att parterna aldrig skulle enas."
+      ]
+    },
+    {
+      "id": "C1-13",
+      "sv": "Det hade varit lättare att acceptera förslaget, om det inte hade framförts så hastigt.",
+      "en": "It would have been easier to accept the proposal if it had not been put forward so hastily.",
+      "groups": [
+        "Det hade varit lättare",
+        "att acceptera förslaget,",
+        "om det inte hade",
+        "framförts så hastigt."
+      ]
+    },
+    {
+      "id": "C1-14",
+      "sv": "Först efter att ha läst igenom hela rapporten insåg hon vilka konsekvenser beslutet skulle få.",
+      "en": "Only after reading the whole report did she realise what consequences the decision would have.",
+      "groups": [
+        "Först efter att ha läst igenom hela rapporten",
+        "insåg hon",
+        "vilka konsekvenser",
+        "beslutet skulle få."
+      ]
+    },
+    {
+      "id": "C1-15",
+      "sv": "Vad som från början tedde sig som en enkel fråga visade sig snart vara betydligt mer komplicerad.",
+      "en": "What at first looked like a simple question soon proved to be far more complicated.",
+      "groups": [
+        "Vad som från början tedde sig som en enkel fråga",
+        "visade sig",
+        "snart",
+        "vara betydligt mer komplicerad."
+      ]
+    },
+    {
+      "id": "C1-16",
+      "sv": "Det är först när man har prövat något själv som man verkligen förstår det.",
+      "en": "It is only when you have tried something yourself that you truly understand it.",
+      "groups": [
+        "Det är först",
+        "när man har prövat",
+        "något själv",
+        "som man verkligen",
+        "förstår det."
+      ]
+    },
+    {
+      "id": "C1-17",
+      "sv": "Det är knappast en slump att de två rapporterna kommer till samma slutsats.",
+      "en": "It is hardly a coincidence that the two reports reach the same conclusion.",
+      "groups": [
+        "Det är knappast",
+        "en slump",
+        "att de två rapporterna",
+        "kommer till",
+        "samma slutsats."
+      ]
+    },
+    {
+      "id": "C1-18",
+      "sv": "Med tanke på de alarmerande siffrorna är det svårt att låta bli att oroa sig.",
+      "en": "Given the alarming figures, it is hard not to worry.",
+      "groups": [
+        "Med tanke på",
+        "de alarmerande siffrorna",
+        "är det svårt",
+        "att låta bli",
+        "att oroa sig."
+      ]
+    },
+    {
+      "id": "C1-19",
+      "sv": "Den historiska bakgrunden till konflikten är mer komplex än vad många vill erkänna.",
+      "en": "The historical background to the conflict is more complex than many want to admit.",
+      "groups": [
+        "Den historiska bakgrunden",
+        "till konflikten",
+        "är mer komplex",
+        "än vad många",
+        "vill erkänna."
+      ]
+    },
+    {
+      "id": "C1-20",
+      "sv": "Hade regeringen lyssnat på experternas varningar, hade krisen kanske kunnat undvikas.",
+      "en": "Had the government listened to the experts' warnings, the crisis might perhaps have been avoided.",
+      "groups": [
+        "Hade regeringen",
+        "lyssnat",
+        "på experternas varningar,",
+        "hade krisen kanske",
+        "kunnat undvikas."
+      ]
+    },
+    {
+      "id": "C1-21",
+      "sv": "Enligt en nyligen publicerad studie är det fler än var tredje som aldrig läser en bok.",
+      "en": "According to a recently published study, more than one in three never read a book.",
+      "groups": [
+        "Enligt en nyligen publicerad studie",
+        "är det",
+        "fler än var tredje",
+        "som aldrig läser",
+        "en bok."
+      ]
+    },
+    {
+      "id": "C1-22",
+      "sv": "Utan en tydlig strategi riskerar organisationen att förlora både pengar och förtroende.",
+      "en": "Without a clear strategy, the organisation risks losing both money and trust.",
+      "groups": [
+        "Utan en tydlig strategi",
+        "riskerar organisationen",
+        "att förlora",
+        "både pengar",
+        "och förtroende."
+      ]
+    },
+    {
+      "id": "C1-23",
+      "sv": "Språket speglar inte bara vårt tänkande utan också de värderingar vi delar med varandra.",
+      "en": "Language reflects not only our thinking but also the values we share with one another.",
+      "groups": [
+        "Språket speglar",
+        "inte bara vårt tänkande",
+        "utan också",
+        "de värderingar",
+        "vi delar med varandra."
+      ]
+    },
+    {
+      "id": "C1-24",
+      "sv": "Ingenting tyder på att den nya lagen kommer att få den effekt som politikerna hoppats på.",
+      "en": "Nothing suggests that the new law will have the effect the politicians hoped for.",
+      "groups": [
+        "Ingenting tyder",
+        "på att den nya lagen",
+        "kommer att få",
+        "den effekt",
+        "som politikerna hoppats på."
+      ]
+    },
+    {
+      "id": "C1-25",
+      "sv": "Hennes argument framstår som övertygande, men de bygger på antaganden som aldrig prövats.",
+      "en": "Her argument seems convincing, but it rests on assumptions that have never been tested.",
+      "groups": [
+        "Hennes argument",
+        "framstår som övertygande,",
+        "men de bygger",
+        "på antaganden",
+        "som aldrig prövats."
+      ]
+    },
+    {
+      "id": "C1-26",
+      "sv": "Man kan knappast bortse från att kulturella skillnader påverkar hur människor kommunicerar.",
+      "en": "One can hardly overlook the fact that cultural differences affect how people communicate.",
+      "groups": [
+        "Man kan knappast",
+        "bortse från",
+        "att kulturella skillnader",
+        "påverkar hur människor",
+        "kommunicerar."
+      ]
+    },
+    {
+      "id": "C1-27",
+      "sv": "Det är en fråga som vi, trots våra bästa ansträngningar, fortfarande inte har kunnat besvara.",
+      "en": "It is a question that we, despite our best efforts, still have not been able to answer.",
+      "groups": [
+        "Det är en fråga",
+        "som vi, trots våra",
+        "bästa ansträngningar,",
+        "fortfarande inte",
+        "har kunnat besvara."
+      ]
+    },
+    {
+      "id": "C1-28",
+      "sv": "Den som vill förstå samhällets utveckling måste beakta både ekonomiska och kulturella faktorer.",
+      "en": "Anyone who wants to understand the development of society must consider both economic and cultural factors.",
+      "groups": [
+        "Den som vill förstå",
+        "samhällets utveckling",
+        "måste beakta",
+        "både ekonomiska och kulturella",
+        "faktorer."
+      ]
+    },
+    {
+      "id": "C1-29",
+      "sv": "Man kan inte begära att allmänheten ska acceptera förändringar som ingen har förklarat ordentligt.",
+      "en": "One cannot expect the public to accept changes that nobody has properly explained.",
+      "groups": [
+        "Man kan inte begära",
+        "att allmänheten ska acceptera",
+        "förändringar",
+        "som ingen har förklarat",
+        "ordentligt."
+      ]
+    },
+    {
+      "id": "C1-30",
+      "sv": "Trots att hon i flera år hade arbetat under svåra förhållanden, nekade hon att ge upp.",
+      "en": "Although she had worked under difficult conditions for several years, she refused to give up.",
+      "groups": [
+        "Trots att hon",
+        "i flera år",
+        "hade arbetat",
+        "under svåra förhållanden,",
+        "nekade hon",
+        "att ge upp."
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "id": "C2-01",
+      "sv": "Hade inte pressen granskat saken så noggrant, hade skandalen aldrig uppmärksammats.",
+      "en": "Had the press not scrutinised the matter so carefully, the scandal would never have been noticed.",
+      "groups": [
+        "Hade inte pressen",
+        "granskat saken så noggrant,",
+        "hade skandalen aldrig",
+        "uppmärksammats."
+      ]
+    },
+    {
+      "id": "C2-02",
+      "sv": "Hur man än vänder på saken, framstår beslutet som ett försök att skydda egna intressen.",
+      "en": "However one looks at it, the decision appears to be an attempt to protect one's own interests.",
+      "groups": [
+        "Hur man än vänder på saken,",
+        "framstår beslutet",
+        "som ett försök",
+        "att skydda egna intressen."
+      ]
+    },
+    {
+      "id": "C2-03",
+      "sv": "Så mycket som han än har försökt dölja sina misstag har de med tiden blivit allt mer uppenbara.",
+      "en": "However much he has tried to conceal his mistakes, they have over time become more and more obvious.",
+      "groups": [
+        "Så mycket som han än har försökt dölja",
+        "sina misstag",
+        "har de med tiden",
+        "blivit allt mer uppenbara."
+      ]
+    },
+    {
+      "id": "C2-04",
+      "sv": "Så länge den offentliga debatten präglas av polarisering går det sällan att nå en gemensam förståelse.",
+      "en": "As long as public debate is marked by polarisation, it is rarely possible to reach a shared understanding.",
+      "groups": [
+        "Så länge den offentliga debatten",
+        "präglas av polarisering",
+        "går det sällan",
+        "att nå en gemensam förståelse."
+      ]
+    },
+    {
+      "id": "C2-05",
+      "sv": "Vad man än säger om hans metoder har han ändå lyckats förändra hela branschen.",
+      "en": "Whatever one says about his methods, he has nonetheless succeeded in transforming the entire industry.",
+      "groups": [
+        "Vad man än säger",
+        "om hans metoder",
+        "har han ändå",
+        "lyckats förändra",
+        "hela branschen."
+      ]
+    },
+    {
+      "id": "C2-06",
+      "sv": "Först i efterhand, när allt redan var förlorat, insåg de vilket misstag de hade gjort.",
+      "en": "Only in hindsight, when everything was already lost, did they realise what mistake they had made.",
+      "groups": [
+        "Först i efterhand,",
+        "när allt redan var förlorat,",
+        "insåg de",
+        "vilket misstag",
+        "de hade gjort."
+      ]
+    },
+    {
+      "id": "C2-07",
+      "sv": "Det är ingalunda självklart att en ökad tillväxt i sig leder till ett mer rättvist samhälle.",
+      "en": "It is by no means self-evident that increased growth in itself leads to a more just society.",
+      "groups": [
+        "Det är ingalunda",
+        "självklart",
+        "att en ökad tillväxt",
+        "i sig leder",
+        "till ett mer rättvist samhälle."
+      ]
+    },
+    {
+      "id": "C2-08",
+      "sv": "Vore det inte för de frivilliga insatserna i byn hade många av de drabbade stått helt utan hjälp.",
+      "en": "Were it not for the volunteer efforts in the village, many of those affected would have been left entirely without help.",
+      "groups": [
+        "Vore det inte",
+        "för de frivilliga insatserna",
+        "i byn",
+        "hade många av de drabbade",
+        "stått helt utan hjälp."
+      ]
+    },
+    {
+      "id": "C2-09",
+      "sv": "Den nya lagstiftningen skulle, enligt kritikerna, ha krävt en betydligt mer omfattande konsekvensanalys.",
+      "en": "According to critics, the new legislation should have required a considerably more extensive impact assessment.",
+      "groups": [
+        "Den nya lagstiftningen",
+        "skulle, enligt kritikerna,",
+        "ha krävt",
+        "en betydligt mer omfattande",
+        "konsekvensanalys."
+      ]
+    },
+    {
+      "id": "C2-10",
+      "sv": "Vilket av de tre alternativen som i slutändan väljs får konsekvenser som ingen i dag helt kan överblicka.",
+      "en": "Whichever of the three options is ultimately chosen will have consequences that no one can fully survey today.",
+      "groups": [
+        "Vilket av de tre alternativen",
+        "som i slutändan väljs",
+        "får konsekvenser",
+        "som ingen i dag",
+        "helt kan överblicka."
+      ]
+    },
+    {
+      "id": "C2-11",
+      "sv": "Med tanke på hur djupt rotade fördomarna var förvånade det ingen att reformerna mötte så kraftigt motstånd.",
+      "en": "Given how deeply rooted the prejudices were, it surprised no one that the reforms met such strong resistance.",
+      "groups": [
+        "Med tanke på hur djupt rotade",
+        "fördomarna var",
+        "förvånade det ingen",
+        "att reformerna mötte",
+        "så kraftigt motstånd."
+      ]
+    },
+    {
+      "id": "C2-12",
+      "sv": "Hennes kritik, som riktades mot kollegornas bristande ansvarstagande, väckte en häftig men nödvändig debatt.",
+      "en": "Her criticism, which was aimed at her colleagues' lack of responsibility, sparked a fierce but necessary debate.",
+      "groups": [
+        "Hennes kritik,",
+        "som riktades mot",
+        "kollegornas bristande ansvarstagande,",
+        "väckte",
+        "en häftig men nödvändig debatt."
+      ]
+    },
+    {
+      "id": "C2-13",
+      "sv": "Ingenting i hennes tidigare verk hade förberett läsarna på den mörka ton som präglade romanens sista kapitel.",
+      "en": "Nothing in her earlier works had prepared readers for the dark tone that marked the novel's final chapter.",
+      "groups": [
+        "Ingenting i hennes tidigare verk",
+        "hade förberett läsarna",
+        "på den mörka ton",
+        "som präglade romanens",
+        "sista kapitel."
+      ]
+    },
+    {
+      "id": "C2-14",
+      "sv": "Vilken betydelse man än tillmäter de gamla dokumenten står det klart att de kastar nytt ljus över händelserna.",
+      "en": "Whatever significance one attaches to the old documents, it is clear that they shed new light on the events.",
+      "groups": [
+        "Vilken betydelse man än tillmäter",
+        "de gamla dokumenten",
+        "står det klart",
+        "att de kastar nytt ljus",
+        "över händelserna."
+      ]
+    },
+    {
+      "id": "C2-15",
+      "sv": "Att döma av de fragmentariska källorna var det en ganska utbredd uppfattning att kriget snart skulle vara över.",
+      "en": "Judging by the fragmentary sources, it was a fairly widespread view that the war would soon be over.",
+      "groups": [
+        "Att döma av",
+        "de fragmentariska källorna",
+        "var det",
+        "en ganska utbredd uppfattning",
+        "att kriget snart skulle vara över."
+      ]
+    },
+    {
+      "id": "C2-16",
+      "sv": "Att de båda bröderna så tidigt kom att ta olika vägar i livet var knappast förvånande för dem som kände familjen.",
+      "en": "That the two brothers so early came to take different paths in life was hardly surprising to those who knew the family.",
+      "groups": [
+        "Att de båda bröderna",
+        "så tidigt kom att ta",
+        "olika vägar i livet",
+        "var knappast förvånande",
+        "för dem som kände familjen."
+      ]
+    },
+    {
+      "id": "C2-17",
+      "sv": "Även om forskarna enades om slutsatsen var metoderna så omstridda att resultaten aldrig fick något brett genomslag.",
+      "en": "Even though the researchers agreed on the conclusion, the methods were so contested that the results never gained wide acceptance.",
+      "groups": [
+        "Även om forskarna enades",
+        "om slutsatsen",
+        "var metoderna så omstridda",
+        "att resultaten aldrig fick",
+        "något brett genomslag."
+      ]
+    },
+    {
+      "id": "C2-18",
+      "sv": "Frågan om huruvida människan i grunden är god eller ond har sysselsatt filosofer i årtusenden.",
+      "en": "The question of whether human beings are fundamentally good or evil has occupied philosophers for millennia.",
+      "groups": [
+        "Frågan",
+        "om huruvida",
+        "människan i grunden",
+        "är god eller ond",
+        "har sysselsatt",
+        "filosofer i årtusenden."
+      ]
+    },
+    {
+      "id": "C2-19",
+      "sv": "Det är inte förrän man har sett konsekvenserna med egna ögon som man helt begriper allvaret i frågan.",
+      "en": "It is not until one has seen the consequences with one's own eyes that one fully grasps the seriousness of the matter.",
+      "groups": [
+        "Det är inte förrän",
+        "man har sett",
+        "konsekvenserna",
+        "med egna ögon",
+        "som man helt begriper",
+        "allvaret i frågan."
+      ]
+    },
+    {
+      "id": "C2-20",
+      "sv": "Hade hon vetat vad som väntade henne i den främmande staden, hade hon nog aldrig lämnat sitt hem i byn.",
+      "en": "Had she known what awaited her in the foreign city, she would probably never have left her home in the village.",
+      "groups": [
+        "Hade hon vetat",
+        "vad som väntade henne",
+        "i den främmande staden,",
+        "hade hon nog aldrig",
+        "lämnat sitt hem",
+        "i byn."
+      ]
+    },
+    {
+      "id": "C2-21",
+      "sv": "Det är svårt att säga om den förändring som vi nu bevittnar är ett tecken på framsteg eller på förfall.",
+      "en": "It is hard to say whether the change we are now witnessing is a sign of progress or of decline.",
+      "groups": [
+        "Det är svårt",
+        "att säga",
+        "om den förändring",
+        "som vi nu bevittnar",
+        "är ett tecken",
+        "på framsteg eller på förfall."
+      ]
+    },
+    {
+      "id": "C2-22",
+      "sv": "Verkets betydelse för den svenska litteraturen kan knappast överskattas, även om kritikerna länge förbisett det.",
+      "en": "The work's significance for Swedish literature can hardly be overestimated, even though critics long overlooked it.",
+      "groups": [
+        "Verkets betydelse",
+        "för den svenska litteraturen",
+        "kan knappast överskattas,",
+        "även om kritikerna",
+        "länge",
+        "förbisett det."
+      ]
+    },
+    {
+      "id": "C2-23",
+      "sv": "Ju mer vi granskar de dokument som bevarats från den tiden, desto svårare blir det att fälla några entydiga domar.",
+      "en": "The more closely we examine the documents preserved from that period, the harder it becomes to pass any unambiguous judgements.",
+      "groups": [
+        "Ju mer vi granskar",
+        "de dokument som bevarats",
+        "från den tiden,",
+        "desto svårare blir det",
+        "att fälla",
+        "några entydiga domar."
+      ]
+    },
+    {
+      "id": "C2-24",
+      "sv": "Hans uttalanden, som ofta tolkats som ironiska, avslöjade i själva verket en djup besvikelse över hur saken hanterats.",
+      "en": "His remarks, which were often read as ironic, in fact revealed a deep disappointment at the way the matter had been handled.",
+      "groups": [
+        "Hans uttalanden,",
+        "som ofta tolkats som ironiska,",
+        "avslöjade",
+        "i själva verket",
+        "en djup besvikelse",
+        "över hur saken hanterats."
+      ]
+    },
+    {
+      "id": "C2-25",
+      "sv": "Trots de många timmarna i arkiven hade historikern inte lyckats bekräfta de rykten som cirkulerat i byn i generationer.",
+      "en": "Despite the many hours in the archives, the historian had not managed to confirm the rumours that had circulated in the village for generations.",
+      "groups": [
+        "Trots de många timmarna i arkiven",
+        "hade historikern",
+        "inte lyckats bekräfta",
+        "de rykten",
+        "som cirkulerat i byn",
+        "i generationer."
+      ]
+    },
+    {
+      "id": "C2-26",
+      "sv": "Vem som till slut tar ansvar för de misslyckade reformerna återstår att se, men frågan har redan splittrat partiet i två läger.",
+      "en": "Who will ultimately take responsibility for the failed reforms remains to be seen, but the question has already split the party into two camps.",
+      "groups": [
+        "Vem som till slut tar ansvar",
+        "för de misslyckade reformerna",
+        "återstår att se,",
+        "men frågan",
+        "har redan splittrat",
+        "partiet i två läger."
+      ]
+    },
+    {
+      "id": "C2-27",
+      "sv": "Först när skuggorna började falla över dalen insåg de, med en blandning av lättnad och oro, att resan knappast skulle vara slut före gryningen.",
+      "en": "Only when shadows began to fall over the valley did they realise, with a mix of relief and anxiety, that the journey would hardly be over before dawn.",
+      "groups": [
+        "Först när skuggorna började falla över dalen",
+        "insåg de,",
+        "med en blandning av lättnad och oro,",
+        "att resan",
+        "knappast skulle vara slut",
+        "före gryningen."
+      ]
+    },
+    {
+      "id": "C2-28",
+      "sv": "Man kan med fog hävda att språket inte bara återspeglar verkligheten utan också formar den, och att varje ord bär spår av de maktförhållanden som det uppstått i.",
+      "en": "One can justifiably argue that language not only reflects reality but also shapes it, and that every word bears traces of the power relations in which it arose.",
+      "groups": [
+        "Man kan med fog hävda",
+        "att språket inte bara återspeglar verkligheten",
+        "utan också formar den,",
+        "och att varje ord bär spår",
+        "av de maktförhållanden",
+        "som det uppstått i."
+      ]
+    },
+    {
+      "id": "C2-29",
+      "sv": "Skulle regeringen välja att ignorera de återkommande varningarna från forskarna, skulle landet få betala ett högt pris i framtiden.",
+      "en": "Should the government choose to ignore the recurring warnings from researchers, the country would pay a high price in the future.",
+      "groups": [
+        "Skulle regeringen välja",
+        "att ignorera",
+        "de återkommande varningarna",
+        "från forskarna,",
+        "skulle landet få betala",
+        "ett högt pris",
+        "i framtiden."
+      ]
+    },
+    {
+      "id": "C2-30",
+      "sv": "Den bild av staden som hon målade upp i romanen, med sina slitna gator och sina sällsynta ögonblick av skönhet, stämmer knappast överens med den verklighet som vi möter idag.",
+      "en": "The image of the city she painted in the novel, with its worn streets and rare moments of beauty, hardly matches the reality we encounter today.",
+      "groups": [
+        "Den bild av staden",
+        "som hon målade upp i romanen,",
+        "med sina slitna gator",
+        "och sina sällsynta ögonblick av skönhet,",
+        "stämmer knappast överens",
+        "med den verklighet",
+        "som vi möter idag."
+      ]
+    }
+  ]
+}
