@@ -4275,7 +4275,7 @@ function colloquialOf(raw) {
   const distractors = raw.distractors.map((d) => str(d).trim());
   const options = [natural, ...distractors];
   if (distractors.some((d) => !d) || new Set(options).size !== 3 || natural === school) return null;
-  return { id, school, natural, distractors, note };
+  return { id, school, natural, distractors, note, school_fr: str(raw.school_fr).trim(), natural_fr: str(raw.natural_fr).trim() };
 }
 /** Reads data/colloquial.json once: { A1: [...], …, C2: [...] }. Malformed entries are skipped and counted in one console warning. */
 async function colloquialFetch() {
@@ -4447,12 +4447,12 @@ function colloquialReveal(it) {
       h("div", { class: "col-card" },
         h("span", { class: "label", text: "Manuel" }),
         h("p", { class: "col-sv", lang: "sv", text: it.school }),
-        h("p", { class: "wo-en", lang: "fr", text: it.school_fr })),
+        it.school_fr ? h("p", { class: "wo-en", lang: "fr", text: it.school_fr }) : null),
       h("div", { class: "col-card is-natural" },
         h("span", { class: "label", text: "Langue courante" }),
         h("p", { class: "col-sv", lang: "sv" }, h("span", { lang: "sv", text: it.natural }),
           synth ? h("button", { class: "btn", type: "button", "aria-label": "Écouter la version courante", onclick: () => colloquialSpeak(it.natural) }, icon("speaker"), "Écouter") : null),
-        h("p", { class: "wo-en", lang: "fr", text: it.natural_fr }))),
+        it.natural_fr ? h("p", { class: "wo-en", lang: "fr", text: it.natural_fr }) : null)),
     h("span", { class: "label", text: "Registre" }),
     h("p", { class: "sit-style", text: it.note }));
 }
