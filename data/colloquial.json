@@ -8,7 +8,9 @@
         "Jag vet ej.",
         "Jag har inte kunskap om det."
       ],
-      "note": "Dans les réponses courtes, la langue parlée omet souvent le sujet. 'Vet inte' est le « je ne sais pas » du quotidien ; 'vet ej' est archaïque."
+      "note": "Dans les réponses courtes, la langue parlée omet souvent le sujet. 'Vet inte' est le « je ne sais pas » du quotidien ; 'vet ej' est archaïque.",
+      "school_fr": "Je ne sais pas.",
+      "natural_fr": "Je sais pas."
     },
     {
       "id": "A1-02",
@@ -18,7 +20,9 @@
         "Vad utför du för närvarande?",
         "Vad är det du gör för något?"
       ],
-      "note": "'Vad håller du på med?' est la façon de demander ce que quelqu'un est en train de faire. 'Vad gör du?' est correct mais neutre ; les autres sonnent raides."
+      "note": "'Vad håller du på med?' est la façon de demander ce que quelqu'un est en train de faire. 'Vad gör du?' est correct mais neutre ; les autres sonnent raides.",
+      "school_fr": "Que fais-tu ?",
+      "natural_fr": "Tu fais quoi ?"
     },
     {
       "id": "A1-03",
@@ -28,7 +32,9 @@
         "Jag begriper inte.",
         "Jag förstår icke."
       ],
-      "note": "'Fattar inte' (« je ne comprends pas ») est la forme orale et familière. 'Förstår inte' est le mot standard ; 'icke' est archaïque."
+      "note": "'Fattar inte' (« je ne comprends pas ») est la forme orale et familière. 'Förstår inte' est le mot standard ; 'icke' est archaïque.",
+      "school_fr": "Je ne comprends pas.",
+      "natural_fr": "Je pige pas."
     },
     {
       "id": "A1-04",
@@ -38,7 +44,9 @@
         "Jag har icke tid.",
         "Tiden räcker inte för mig."
       ],
-      "note": "'Jag hinner inte' est ce que l'on dit quand on ne peut pas caser quelque chose dans son emploi du temps. 'Jag har inte tid' est correct mais sonne comme un manuel."
+      "note": "'Jag hinner inte' est ce que l'on dit quand on ne peut pas caser quelque chose dans son emploi du temps. 'Jag har inte tid' est correct mais sonne comme un manuel.",
+      "school_fr": "Je n'ai pas le temps.",
+      "natural_fr": "J'ai pas le temps."
     },
     {
       "id": "A1-05",
@@ -48,7 +56,9 @@
         "Det tycker jag inte om.",
         "Det behagar mig inte."
       ],
-      "note": "'Gillar' est le mot courant pour « aimer ». 'Tycker om' est correct et employé, mais plus soutenu à l'oral ; 'behagar' est littéraire."
+      "note": "'Gillar' est le mot courant pour « aimer ». 'Tycker om' est correct et employé, mais plus soutenu à l'oral ; 'behagar' est littéraire.",
+      "school_fr": "Je n'aime pas cela.",
+      "natural_fr": "Ça me plaît pas."
     },
     {
       "id": "A1-06",
@@ -58,7 +68,9 @@
         "God dag, hur mår Ni?",
         "Hej, hur mår du, mår du bra?"
       ],
-      "note": "'Hur är läget?' (« comment ça va ? ») est la salutation familière. 'Ni' est le vouvoiement, employé avec des inconnus et dans les situations de service."
+      "note": "'Hur är läget?' (« comment ça va ? ») est la salutation familière. 'Ni' est le vouvoiement, employé avec des inconnus et dans les situations de service.",
+      "school_fr": "Bonjour, comment vas-tu ?",
+      "natural_fr": "Salut, ça roule ?"
     },
     {
       "id": "A1-07",
@@ -68,7 +80,9 @@
         "Det är mycket bra.",
         "Det är oerhört gott."
       ],
-      "note": "'Jättebra' est l'intensif courant. 'Väldigt' est neutre ; 'mycket' et 'oerhört' sonnent écrits."
+      "note": "'Jättebra' est l'intensif courant. 'Väldigt' est neutre ; 'mycket' et 'oerhört' sonnent écrits.",
+      "school_fr": "C'est très bien.",
+      "natural_fr": "C'est trop bien."
     },
     {
       "id": "A1-08",
@@ -78,7 +92,9 @@
         "Vi återses senare.",
         "Jag önskar dig en fortsatt trevlig dag."
       ],
-      "note": "'Vi ses senare' est l'équivalent courant de « à tout à l'heure ». 'Vi hörs' signifie « on se parle bientôt » et convient aux échanges par téléphone ou message."
+      "note": "'Vi ses senare' est l'équivalent courant de « à tout à l'heure ». 'Vi hörs' signifie « on se parle bientôt » et convient aux échanges par téléphone ou message.",
+      "school_fr": "Nous nous verrons plus tard.",
+      "natural_fr": "On se voit plus tard !"
     },
     {
       "id": "A1-09",
@@ -88,7 +104,9 @@
         "Jag är i hög grad trött.",
         "Jag befinner mig i ett tillstånd av trötthet."
       ],
-      "note": "'Jättetrött' est la façon courante de dire « tellement fatigué ». 'Mycket trött' est correct mais sonne écrit ; les autres sont guindés."
+      "note": "'Jättetrött' est la façon courante de dire « tellement fatigué ». 'Mycket trött' est correct mais sonne écrit ; les autres sont guindés.",
+      "school_fr": "Je suis très fatigué.",
+      "natural_fr": "Je suis crevé."
     },
     {
       "id": "A1-10",
@@ -98,7 +116,9 @@
         "Jag talar icke svenska särskilt väl.",
         "Min svenska är inte särskilt god."
       ],
-      "note": "'Prata' est le verbe courant pour parler ; 'tala' est le mot écrit et celui des manuels. 'Så bra svenska' est l'ordre des mots typique à l'oral."
+      "note": "'Prata' est le verbe courant pour parler ; 'tala' est le mot écrit et celui des manuels. 'Så bra svenska' est l'ordre des mots typique à l'oral.",
+      "school_fr": "Je ne parle pas très bien suédois.",
+      "natural_fr": "Je parle pas trop bien le suédois."
     }
   ],
   "A2": [
@@ -110,7 +130,9 @@
         "Jag har inte något att yttra.",
         "Jag har ingenting att tillägga."
       ],
-      "note": "'Inget' est la forme orale habituelle de 'inte något'. La version complète est correcte mais sonne scolaire ; 'yttra' est soutenu."
+      "note": "'Inget' est la forme orale habituelle de 'inte något'. La version complète est correcte mais sonne scolaire ; 'yttra' est soutenu.",
+      "school_fr": "Je n'ai rien à dire.",
+      "natural_fr": "J'ai rien à dire."
     },
     {
       "id": "A2-02",
@@ -120,7 +142,9 @@
         "Det återstår för oss att se.",
         "Vi skall se det."
       ],
-      "note": "'Vi får se' (« on verra ») est l'expression pour laisser un résultat ouvert. 'Vi kommer att se' ressemble à une traduction littérale ; 'skall' est archaïque."
+      "note": "'Vi får se' (« on verra ») est l'expression pour laisser un résultat ouvert. 'Vi kommer att se' ressemble à une traduction littérale ; 'skall' est archaïque.",
+      "school_fr": "Nous verrons bien.",
+      "natural_fr": "On verra bien."
     },
     {
       "id": "A2-03",
@@ -130,7 +154,9 @@
         "Jag uppfattar att du känner en viss besvikelse.",
         "Jag inser det faktum att du är besviken."
       ],
-      "note": "'Fattar' est le « j'ai compris » familier. 'Förstår' est standard ; 'uppfattar' et 'inser det faktum' sonnent soutenus ou traduits."
+      "note": "'Fattar' est le « j'ai compris » familier. 'Förstår' est standard ; 'uppfattar' et 'inser det faktum' sonnent soutenus ou traduits.",
+      "school_fr": "Je comprends que tu sois déçu.",
+      "natural_fr": "Je comprends que t'es déçu."
     },
     {
       "id": "A2-04",
@@ -140,7 +166,9 @@
         "Jag ser inte det goda i förslaget.",
         "Förslaget är icke ett gott förslag."
       ],
-      "note": "'Ingen vidare idé' (« pas une super idée ») est une façon discrète et courante de le dire. La phrase scolaire est correcte mais explicite le jugement."
+      "note": "'Ingen vidare idé' (« pas une super idée ») est une façon discrète et courante de le dire. La phrase scolaire est correcte mais explicite le jugement.",
+      "school_fr": "Je ne pense pas que ce soit une bonne proposition.",
+      "natural_fr": "C'est pas une super idée."
     },
     {
       "id": "A2-05",
@@ -150,7 +178,9 @@
         "Det har ingen betydelse för mig.",
         "Det medför ingen skada."
       ],
-      "note": "'Det gör inget' (« ça ne fait rien ») est la réponse normale à l'oral. 'Ingenting' est correct mais plus appuyé."
+      "note": "'Det gör inget' (« ça ne fait rien ») est la réponse normale à l'oral. 'Ingenting' est correct mais plus appuyé.",
+      "school_fr": "Ça ne fait rien.",
+      "natural_fr": "Ça fait rien."
     },
     {
       "id": "A2-06",
@@ -160,7 +190,9 @@
         "Jag känner en stor glädje över att du kom.",
         "Det gläder mig högeligen att du kom."
       ],
-      "note": "'Jätte-' est l'intensif courant. 'Mycket' est correct mais un peu écrit ; les deux autres sonnent raides."
+      "note": "'Jätte-' est l'intensif courant. 'Mycket' est correct mais un peu écrit ; les deux autres sonnent raides.",
+      "school_fr": "Je suis très heureux que tu sois venu.",
+      "natural_fr": "Je suis trop content que t'sois venu."
     },
     {
       "id": "A2-07",
@@ -170,7 +202,9 @@
         "Jag saknar möjlighet att infinna mig.",
         "Det står inte i min makt att närvara."
       ],
-      "note": "'Jag kan inte komma' est la façon courante de décliner une invitation. 'Har inte möjlighet att' est correct mais soutenu et administratif."
+      "note": "'Jag kan inte komma' est la façon courante de décliner une invitation. 'Har inte möjlighet att' est correct mais soutenu et administratif.",
+      "school_fr": "Je n'ai pas la possibilité de venir.",
+      "natural_fr": "Je peux pas venir."
     },
     {
       "id": "A2-08",
@@ -180,7 +214,9 @@
         "Vi har ännu icke haft tillfälle att diskutera detta.",
         "Vi har inte haft tillfälle att samtala om saken ännu."
       ],
-      "note": "'Hunnit prata om' et 'än' sont des formes courantes. 'Diskutera' et 'tillfälle' sont soutenus ; 'icke' est archaïque."
+      "note": "'Hunnit prata om' et 'än' sont des formes courantes. 'Diskutera' et 'tillfälle' sont soutenus ; 'icke' est archaïque.",
+      "school_fr": "Nous n'avons pas encore eu le temps d'en discuter.",
+      "natural_fr": "On n'a pas encore eu le temps d'en parler."
     },
     {
       "id": "A2-09",
@@ -190,7 +226,9 @@
         "Det är besvärligt att uttala sig om detta.",
         "Det är ett svårbedömt ämne att yttra sig om."
       ],
-      "note": "Les fragments courts comme 'Svårt att säga' sont normaux à l'oral. La phrase complète est correcte mais sonne comme un manuel ; les autres sont raides."
+      "note": "Les fragments courts comme 'Svårt att säga' sont normaux à l'oral. La phrase complète est correcte mais sonne comme un manuel ; les autres sont raides.",
+      "school_fr": "Il est difficile de le dire.",
+      "natural_fr": "Dur à dire."
     },
     {
       "id": "A2-10",
@@ -200,7 +238,9 @@
         "Det var inte av särskilt underhållande art.",
         "Det var icke särdeles behagligt."
       ],
-      "note": "'Kul' est le mot courant pour « amusant ». 'Roligt' est le mot standard ; 'särskilt' et 'särdeles' sonnent plus écrits."
+      "note": "'Kul' est le mot courant pour « amusant ». 'Roligt' est le mot standard ; 'särskilt' et 'särdeles' sonnent plus écrits.",
+      "school_fr": "Ce n'était pas particulièrement amusant.",
+      "natural_fr": "C'était pas drôle."
     }
   ],
   "B1": [
@@ -212,7 +252,9 @@
         "Dessvärre är jag förhindrad att närvara.",
         "Tyvärr står det mig icke till buds att komma."
       ],
-      "note": "'Tyvärr' est ce que l'on dit ; 'dessvärre' est correct mais soutenu ou écrit. 'Förhindrad' et 'icke till buds' sonnent administratifs."
+      "note": "'Tyvärr' est ce que l'on dit ; 'dessvärre' est correct mais soutenu ou écrit. 'Förhindrad' et 'icke till buds' sonnent administratifs.",
+      "school_fr": "Malheureusement, je ne peux pas venir.",
+      "natural_fr": "Désolé, je peux pas venir."
     },
     {
       "id": "B1-02",
@@ -222,7 +264,9 @@
         "Dock blev utfallet icke så som vi hade väntat.",
         "Resultatet blev dock inte det vi väntat oss, emellertid."
       ],
-      "note": "'Men' est le mot courant d'opposition. 'Emellertid' et 'dock' sont soutenus et surtout écrits ; 'icke' est archaïque."
+      "note": "'Men' est le mot courant d'opposition. 'Emellertid' et 'dock' sont soutenus et surtout écrits ; 'icke' est archaïque.",
+      "school_fr": "Cependant, le résultat n'a pas été celui que nous attendions.",
+      "natural_fr": "Mais le résultat n'a pas été à la hauteur."
     },
     {
       "id": "B1-03",
@@ -232,7 +276,9 @@
         "På grund av regnet förblev vi hemma.",
         "Emedan det regnade förblev vi hemma."
       ],
-      "note": "À l'oral, 'så' relie la cause et la conséquence. 'Eftersom' est correct mais sonne écrit ; 'på grund av' et 'emedan' sont soutenus."
+      "note": "À l'oral, 'så' relie la cause et la conséquence. 'Eftersom' est correct mais sonne écrit ; 'på grund av' et 'emedan' sont soutenus.",
+      "school_fr": "Comme il pleuvait, nous sommes restés à la maison.",
+      "natural_fr": "Il pleuvait, donc on est restés à la maison."
     },
     {
       "id": "B1-04",
@@ -242,7 +288,9 @@
         "Man torde icke glömma att ringa tillbaka.",
         "Det är viktigt att man inte glömmer att ringa tillbaka."
       ],
-      "note": "L'impératif 'Glöm inte' est le rappel naturel à l'oral. 'Man bör' est correct mais sonne comme un avis ou une règle."
+      "note": "L'impératif 'Glöm inte' est le rappel naturel à l'oral. 'Man bör' est correct mais sonne comme un avis ou une règle.",
+      "school_fr": "Il ne faut pas oublier de rappeler.",
+      "natural_fr": "N'oublie pas de rappeler."
     },
     {
       "id": "B1-05",
@@ -252,7 +300,9 @@
         "Jag anser att det utgör en god idé.",
         "Enligt min mening är det en bra idé att göra detta."
       ],
-      "note": "À l'oral, 'att' est souvent omis après 'tycker', si bien que 'jag tycker det är' est la forme normale. La version scolaire est correcte ; les autres sont soutenues."
+      "note": "À l'oral, 'att' est souvent omis après 'tycker', si bien que 'jag tycker det är' est la forme normale. La version scolaire est correcte ; les autres sont soutenues.",
+      "school_fr": "Je trouve que c'est une bonne idée.",
+      "natural_fr": "Je trouve c'est une bonne idée."
     },
     {
       "id": "B1-06",
@@ -262,7 +312,9 @@
         "Vi har icke hunnit genomföra allt vi planerat.",
         "Vi har inte kunnat slutföra samtliga planerade uppgifter."
       ],
-      "note": "'Hinna med' (« y arriver ») est courant. 'Genomföra' et 'samtliga' relèvent du style écrit."
+      "note": "'Hinna med' (« y arriver ») est courant. 'Genomföra' et 'samtliga' relèvent du style écrit.",
+      "school_fr": "Nous n'avons pas eu le temps de tout faire comme prévu.",
+      "natural_fr": "On a pas eu le temps de tout faire."
     },
     {
       "id": "B1-07",
@@ -272,7 +324,9 @@
         "Han har erhållit en ny anställning.",
         "Han har fått en ny sysselsättning av arbetsgivaren."
       ],
-      "note": "'Få ett jobberbjudande' est la façon courante de dire qu'on a reçu une offre d'emploi. 'Blivit erbjuden' est correct mais ressemble à une annonce officielle."
+      "note": "'Få ett jobberbjudande' est la façon courante de dire qu'on a reçu une offre d'emploi. 'Blivit erbjuden' est correct mais ressemble à une annonce officielle.",
+      "school_fr": "Il s'est vu offrir un nouvel emploi.",
+      "natural_fr": "Il a eu une proposition de boulot."
     },
     {
       "id": "B1-08",
@@ -282,7 +336,9 @@
         "Jag kände mig djupt besviken över beskedet.",
         "Beskedet gjorde mig i högsta grad besviken."
       ],
-      "note": "'Rejält' est un intensif courant. 'Mycket' est correct ; 'djupt' et 'i högsta grad' sonnent écrits ou guindés."
+      "note": "'Rejält' est un intensif courant. 'Mycket' est correct ; 'djupt' et 'i högsta grad' sonnent écrits ou guindés.",
+      "school_fr": "J'ai été très déçu par cette nouvelle.",
+      "natural_fr": "J'ai été vachement déçu."
     },
     {
       "id": "B1-09",
@@ -292,7 +348,9 @@
         "Det är eventuellt så att han kommer senare.",
         "Det finns en möjlighet att han kommer senare."
       ],
-      "note": "'Kanske' suffit à l'oral. Les formes plus longues sont correctes mais sonnent écrites ou administratives."
+      "note": "'Kanske' suffit à l'oral. Les formes plus longues sont correctes mais sonnent écrites ou administratives.",
+      "school_fr": "Il est possible qu'il arrive plus tard.",
+      "natural_fr": "Il va peut-être arriver plus tard."
     },
     {
       "id": "B1-10",
@@ -302,7 +360,9 @@
         "Det är icke min avsikt att störa dig.",
         "Det är inte mitt uttalade syfte att besvära dig."
       ],
-      "note": "'Tänkte inte' (« je ne voulais pas ») est la façon courante de dire qu'on n'avait pas l'intention de faire quelque chose. 'Avsikt' et 'syfte' sont des mots écrits."
+      "note": "'Tänkte inte' (« je ne voulais pas ») est la façon courante de dire qu'on n'avait pas l'intention de faire quelque chose. 'Avsikt' et 'syfte' sont des mots écrits.",
+      "school_fr": "Je n'ai pas l'intention de te déranger.",
+      "natural_fr": "J'voulais pas te déranger."
     }
   ],
   "B2": [
@@ -314,7 +374,9 @@
         "Jag saknar fullständig kännedom om händelseförloppet.",
         "Jag har ingen föreställning om vad som förefallit ske."
       ],
-      "note": "'Ingen aning' est l'expression courante ; 'uppfattning' est correct mais soutenu. Les deux autres sont soutenus ou littéraires."
+      "note": "'Ingen aning' est l'expression courante ; 'uppfattning' est correct mais soutenu. Les deux autres sont soutenus ou littéraires.",
+      "school_fr": "Je n'ai aucune idée de ce qui s'est passé.",
+      "natural_fr": "Aucune idée de ce qui s'est passé."
     },
     {
       "id": "B2-02",
@@ -324,7 +386,9 @@
         "Han har företett en märkbar förbättring under den senaste tiden.",
         "Under de senaste tiderna har en påtaglig förbättring kunnat iakttas hos honom."
       ],
-      "note": "'På sistone' (« ces derniers temps ») est l'expression courante. 'Uppvisat en påtaglig förbättring' relève du style de rapport ; 'företett' est archaïque."
+      "note": "'På sistone' (« ces derniers temps ») est l'expression courante. 'Uppvisat en påtaglig förbättring' relève du style de rapport ; 'företett' est archaïque.",
+      "school_fr": "Il a fait preuve d'une nette amélioration ces derniers temps.",
+      "natural_fr": "Il s'est nettement amélioré dernièrement."
     },
     {
       "id": "B2-03",
@@ -334,7 +398,9 @@
         "Jag är av den uppfattningen att du har rätt i det avseendet.",
         "I detta avseende anser jag att du har rätt."
       ],
-      "note": "'Nog' atténue une affirmation, comme les Suédois le font souvent en conversation. La version scolaire est correcte mais sonne comme une dissertation."
+      "note": "'Nog' atténue une affirmation, comme les Suédois le font souvent en conversation. La version scolaire est correcte mais sonne comme une dissertation.",
+      "school_fr": "Je crois que tu as raison à cet égard.",
+      "natural_fr": "T'as sûrement raison là-dessus."
     },
     {
       "id": "B2-04",
@@ -344,7 +410,9 @@
         "Det kvarstår att se hur utvecklingen fortskrider.",
         "Hur det utvecklar sig återstår ännu att konstatera."
       ],
-      "note": "'Vi får väl se hur det går' est la façon orale de laisser un résultat ouvert. 'Återstår att se' est correct mais écrit."
+      "note": "'Vi får väl se hur det går' est la façon orale de laisser un résultat ouvert. 'Återstår att se' est correct mais écrit.",
+      "school_fr": "Il reste à voir comment cela va évoluer.",
+      "natural_fr": "On verra bien comment ça va se passer."
     },
     {
       "id": "B2-05",
@@ -354,7 +422,9 @@
         "Han uppvisar en tendens att alltid anlända för sent.",
         "Det är en egenhet hos honom att alltid komma försenad."
       ],
-      "note": "'Sen' est le mot courant pour « en retard ». La version scolaire est correcte mais détournée ; 'anlända' est soutenu."
+      "note": "'Sen' est le mot courant pour « en retard ». La version scolaire est correcte mais détournée ; 'anlända' est soutenu.",
+      "school_fr": "Il a tendance à toujours arriver en retard.",
+      "natural_fr": "Il est toujours en retard."
     },
     {
       "id": "B2-06",
@@ -364,7 +434,9 @@
         "Vi bör utreda vad som faktiskt inträffade.",
         "Det är angeläget att vi fastställer händelseförloppet."
       ],
-      "note": "'Kolla upp' et 'egentligen' sont des choix courants. 'Utreda', 'inträffa' et 'fastställa' sont soutenus ou propres au style de rapport."
+      "note": "'Kolla upp' et 'egentligen' sont des choix courants. 'Utreda', 'inträffa' et 'fastställa' sont soutenus ou propres au style de rapport.",
+      "school_fr": "Nous devons établir ce qui s'est réellement passé.",
+      "natural_fr": "Faut qu'on vérifie ce qui s'est vraiment passé."
     },
     {
       "id": "B2-07",
@@ -374,7 +446,9 @@
         "Det var ett i högsta grad obehagligt besked.",
         "Beskedet var mycket förtretligt."
       ],
-      "note": "'Jobbigt' (« pénible », « difficile à vivre ») est le mot courant. 'Synnerligen' et 'förtretlig' sonnent soutenus ou désuets."
+      "note": "'Jobbigt' (« pénible », « difficile à vivre ») est le mot courant. 'Synnerligen' et 'förtretlig' sonnent soutenus ou désuets.",
+      "school_fr": "C'était une nouvelle extrêmement désagréable.",
+      "natural_fr": "C'était une sale nouvelle."
     },
     {
       "id": "B2-08",
@@ -384,7 +458,9 @@
         "Jag betvivlar bestämt hans påstående.",
         "Hans påstående väcker hos mig vissa betänkligheter."
       ],
-      "note": "'Tror inte riktigt på' est la façon orale de montrer son scepticisme. La version scolaire est correcte mais lourde."
+      "note": "'Tror inte riktigt på' est la façon orale de montrer son scepticisme. La version scolaire est correcte mais lourde.",
+      "school_fr": "Je m'interroge sur ses affirmations.",
+      "natural_fr": "J'y crois pas trop, à ce qu'il dit."
     },
     {
       "id": "B2-09",
@@ -394,7 +470,9 @@
         "Trots att det var sent på kvällen, beslöt vi att fortsätta arbetet.",
         "Det förhöll sig så att vi, fastän sent, valde att fortsätta arbetet."
       ],
-      "note": "'Köra vidare' (« continuer ») est une expression orale, et 'ändå' clôt la phrase comme on parle. Les autres versions sont soutenues."
+      "note": "'Köra vidare' (« continuer ») est une expression orale, et 'ändå' clôt la phrase comme on parle. Les autres versions sont soutenues.",
+      "school_fr": "Bien qu'il fût tard le soir, nous avons choisi de continuer à travailler.",
+      "natural_fr": "Il était tard, mais on a continué quand même."
     },
     {
       "id": "B2-10",
@@ -404,7 +482,9 @@
         "Jag ber dig vänligen att icke tala så högljutt.",
         "Jag vore tacksam om du inte talade så högt."
       ],
-      "note": "'Kan du sänka rösten lite?' est la demande courante. Les autres sont polies mais raides dans la conversation ordinaire."
+      "note": "'Kan du sänka rösten lite?' est la demande courante. Les autres sont polies mais raides dans la conversation ordinaire.",
+      "school_fr": "Je voudrais te demander de ne pas parler si fort.",
+      "natural_fr": "Tu peux baisser la voix un peu ?"
     }
   ],
   "C1": [
@@ -416,7 +496,9 @@
         "Dessa förhållanden har betydelsefull inverkan på utfallet.",
         "Omständigheterna i fråga äger avgörande betydelse för resultatet."
       ],
-      "note": "'Spelar roll' (« compter ») est l'expression courante. La phrase scolaire est correcte mais ressemble à un rapport ; 'äger' et 'i fråga' sont soutenus."
+      "note": "'Spelar roll' (« compter ») est l'expression courante. La phrase scolaire est correcte mais ressemble à un rapport ; 'äger' et 'i fråga' sont soutenus.",
+      "school_fr": "Ces circonstances jouent beaucoup sur l'issue.",
+      "natural_fr": "Ça joue beaucoup sur la suite."
     },
     {
       "id": "C1-02",
@@ -426,7 +508,9 @@
         "Det torde vara en fråga om perspektiv.",
         "Det förefaller vara en synpunktsfråga av mer principiell karaktär."
       ],
-      "note": "'Smaksak' (« affaire de goût ») est la façon décontractée de clore un débat. Les versions scolaires sont correctes mais académiques."
+      "note": "'Smaksak' (« affaire de goût ») est la façon décontractée de clore un débat. Les versions scolaires sont correctes mais académiques.",
+      "school_fr": "C'est peut-être une question de point de vue.",
+      "natural_fr": "C'est une question de goût, je crois."
     },
     {
       "id": "C1-03",
@@ -436,7 +520,9 @@
         "Det tycks vara så att hon har rätt.",
         "Hon förefaller i allt väsentligt ha rätt i saken."
       ],
-      "note": "'Verkar' est le verbe courant. 'Förefaller' et 'tycks' sont corrects mais écrits ; 'som att' (pour 'som om') est la forme orale."
+      "note": "'Verkar' est le verbe courant. 'Förefaller' et 'tycks' sont corrects mais écrits ; 'som att' (pour 'som om') est la forme orale.",
+      "school_fr": "Il semble qu'elle ait raison.",
+      "natural_fr": "On dirait qu'elle a raison."
     },
     {
       "id": "C1-04",
@@ -446,7 +532,9 @@
         "I rådande omständigheter förefaller det lämpligt att vi iakttar försiktighet.",
         "Med tanke på den prekära situationen är det nödvändigt att vi är aktsamma."
       ],
-      "note": "'Krångligt' (« compliqué ») et 'får vara försiktiga' sont des choix courants. Les versions scolaires sont correctes mais soutenues."
+      "note": "'Krångligt' (« compliqué ») et 'får vara försiktiga' sont des choix courants. Les versions scolaires sont correctes mais soutenues.",
+      "school_fr": "La situation étant très difficile, nous devons faire preuve de prudence.",
+      "natural_fr": "La situation est compliquée, faut être prudents."
     },
     {
       "id": "C1-05",
@@ -456,7 +544,9 @@
         "Han förnekade med bestämdhet att han varit involverad.",
         "Han avfärdade med eftertryck varje antydan om inblandning."
       ],
-      "note": "'Ha något med något att göra' est la façon courante de dire « avoir un rapport avec ». Les versions scolaires sont correctes mais écrites."
+      "note": "'Ha något med något att göra' est la façon courante de dire « avoir un rapport avec ». Les versions scolaires sont correctes mais écrites.",
+      "school_fr": "Il a catégoriquement nié avoir été impliqué dans l'affaire.",
+      "natural_fr": "Il a dit catégoriquement qu'il n'avait rien à voir là-dedans."
     },
     {
       "id": "C1-06",
@@ -466,7 +556,9 @@
         "Det är synnerligen besvärligt att förutse följderna.",
         "Konsekvenserna är mycket svåra att förutse i förväg."
       ],
-      "note": "'Se vart det här leder' (« voir où cela mène ») est une tournure orale naturelle. 'Förutse konsekvenserna' est correct mais soutenu."
+      "note": "'Se vart det här leder' (« voir où cela mène ») est une tournure orale naturelle. 'Förutse konsekvenserna' est correct mais soutenu.",
+      "school_fr": "Il est très difficile de prévoir les conséquences.",
+      "natural_fr": "Difficile de savoir où ça va mener."
     },
     {
       "id": "C1-07",
@@ -476,7 +568,9 @@
         "Ur ett ekonomiskt perspektiv framstår detta som ohållbart.",
         "Från ekonomisk synpunkt är detta icke försvarbart."
       ],
-      "note": "'Ekonomiskt sett' est la forme orale habituelle de « d'un point de vue économique ». 'Ur ett … perspektiv' relève du style écrit."
+      "note": "'Ekonomiskt sett' est la forme orale habituelle de « d'un point de vue économique ». 'Ur ett … perspektiv' relève du style écrit.",
+      "school_fr": "D'un point de vue économique, cela n'est pas défendable.",
+      "natural_fr": "Économiquement, ça se défend pas."
     },
     {
       "id": "C1-08",
@@ -486,7 +580,9 @@
         "Hon är en individ som alltid axlar ansvaret för sina handlingar.",
         "Hon uppvisar ett konsekvent ansvarstagande i sina gärningar."
       ],
-      "note": "Les propositions simples comme 'Hon tar alltid ansvar för det hon gör' sont la façon naturelle de parler. 'Axlar ansvaret' et 'gärningar' sonnent écrits ou littéraires."
+      "note": "Les propositions simples comme 'Hon tar alltid ansvar för det hon gör' sont la façon naturelle de parler. 'Axlar ansvaret' et 'gärningar' sonnent écrits ou littéraires.",
+      "school_fr": "C'est une personne qui assume toujours la responsabilité de ses actes.",
+      "natural_fr": "Elle assume toujours ce qu'elle fait."
     },
     {
       "id": "C1-09",
@@ -496,7 +592,9 @@
         "Vi är fullt medvetna om problemets allvarliga natur.",
         "Problemets allvar står oss fullt klart."
       ],
-      "note": "'Fatta hur allvarligt det är' est la façon orale de dire qu'on mesure la gravité d'une situation. Les deux autres sont soutenues."
+      "note": "'Fatta hur allvarligt det är' est la façon orale de dire qu'on mesure la gravité d'une situation. Les deux autres sont soutenues.",
+      "school_fr": "Nous sommes conscients de la gravité du problème.",
+      "natural_fr": "On se rend compte à quel point c'est grave."
     },
     {
       "id": "C1-10",
@@ -506,7 +604,9 @@
         "Det var ett oundvikligt utfall av händelserna.",
         "Det var något vi icke hade möjlighet att kringgå."
       ],
-      "note": "'Gick inte att komma undan' (« il n'y avait pas moyen d'y échapper ») est une tournure orale idiomatique. 'Oundvikligt' en est l'équivalent écrit."
+      "note": "'Gick inte att komma undan' (« il n'y avait pas moyen d'y échapper ») est une tournure orale idiomatique. 'Oundvikligt' en est l'équivalent écrit.",
+      "school_fr": "C'était inévitable.",
+      "natural_fr": "On pouvait pas y couper."
     }
   ],
   "C2": [
@@ -518,7 +618,9 @@
         "Följaktligen begav vi oss hemåt.",
         "I följd av detta begav vi oss hem."
       ],
-      "note": "'Så' est le connecteur courant. 'Följaktligen' est un lien soutenu, surtout écrit."
+      "note": "'Så' est le connecteur courant. 'Följaktligen' est un lien soutenu, surtout écrit.",
+      "school_fr": "Par conséquent, nous sommes rentrés chez nous.",
+      "natural_fr": "Du coup, on est rentrés."
     },
     {
       "id": "C2-02",
@@ -528,7 +630,9 @@
         "Oaktat omständigheterna beslöt han att fullfölja projektet.",
         "Trots förhållandena valde han att slutföra projektet i sin helhet."
       ],
-      "note": "'Hur det än var' (« quoi qu'il en soit ») est une concession courante à l'oral. Les versions scolaires sont correctes mais soutenues."
+      "note": "'Hur det än var' (« quoi qu'il en soit ») est une concession courante à l'oral. Les versions scolaires sont correctes mais soutenues.",
+      "school_fr": "Malgré les circonstances, il a décidé de mener le projet à son terme.",
+      "natural_fr": "Quoi qu'il en soit, il a continué le projet."
     },
     {
       "id": "C2-03",
@@ -538,7 +642,9 @@
         "Dessvärre synes han icke vara medveten om följderna.",
         "Han förefaller tyvärr vara omedveten om vilka konsekvenser det kan få."
       ],
-      "note": "'Verkar inte fatta' est familier, en conversation. Les versions scolaires sont correctes mais écrites, avec 'synes' et 'förefaller' comme verbes soutenus."
+      "note": "'Verkar inte fatta' est familier, en conversation. Les versions scolaires sont correctes mais écrites, avec 'synes' et 'förefaller' comme verbes soutenus.",
+      "school_fr": "Malheureusement, il semble ignorer les conséquences.",
+      "natural_fr": "Il a l'air de pas se rendre compte de ce qui peut arriver."
     },
     {
       "id": "C2-04",
@@ -548,7 +654,9 @@
         "Jag hade icke förutsett att läget skulle utveckla sig så här.",
         "Det var något jag aldrig hade kunnat föreställa mig i min vildaste fantasi."
       ],
-      "note": "'Trodde verkligen inte att det skulle bli så här' est la façon courante d'exprimer la surprise. 'Icke föreställt mig' est littéraire."
+      "note": "'Trodde verkligen inte att det skulle bli så här' est la façon courante d'exprimer la surprise. 'Icke föreställt mig' est littéraire.",
+      "school_fr": "Je n'aurais jamais imaginé que la situation évoluerait ainsi.",
+      "natural_fr": "Je pensais vraiment pas que ça tournerait comme ça."
     },
     {
       "id": "C2-05",
@@ -558,7 +666,9 @@
         "Vi måste beakta samtliga involverade aktörer i ärendet.",
         "Vi har att rätta oss efter de intressen som berörs av frågan."
       ],
-      "note": "'Alla inblandade' (« toutes les personnes concernées ») est l'expression courante. 'Samtliga parter' et 'i denna fråga' sonnent comme un rapport ou un texte juridique."
+      "note": "'Alla inblandade' (« toutes les personnes concernées ») est l'expression courante. 'Samtliga parter' et 'i denna fråga' sonnent comme un rapport ou un texte juridique.",
+      "school_fr": "Nous devons tenir compte de toutes les parties concernées.",
+      "natural_fr": "Faut prendre en compte tout le monde."
     },
     {
       "id": "C2-06",
@@ -568,7 +678,9 @@
         "Situationen är synnerligen förtvivlad, och jag saknar varje utväg.",
         "Det är en utomordentligt prekär omständighet, och en lösning står mig icke till buds."
       ],
-      "note": "'Helt hopplöst' (« complètement désespérant ») est la façon orale de le dire. Les versions scolaires sont correctes mais littéraires."
+      "note": "'Helt hopplöst' (« complètement désespérant ») est la façon orale de le dire. Les versions scolaires sont correctes mais littéraires.",
+      "school_fr": "C'est une situation désespérée, et je ne vois aucune issue.",
+      "natural_fr": "C'est carrément désespéré, je vois pas comment on s'en sort."
     },
     {
       "id": "C2-07",
@@ -578,7 +690,9 @@
         "Hans argumentation är i högsta grad bristfälligt underbyggd.",
         "Hans resonemang är betydligt mindre övertygande än vad som kunnat förväntas."
       ],
-      "note": "'Hålla måttet' (« être à la hauteur ») est une expression courante. Les versions scolaires sont correctes mais lourdes et écrites."
+      "note": "'Hålla måttet' (« être à la hauteur ») est une expression courante. Les versions scolaires sont correctes mais lourdes et écrites.",
+      "school_fr": "Son argument est à l'évidence très mal étayé.",
+      "natural_fr": "Son argument tient pas la route."
     },
     {
       "id": "C2-08",
@@ -588,7 +702,9 @@
         "Jag kommer att återkomma till frågan vid ett senare tillfälle.",
         "Jag avser att ta upp detta ämne i ett senare sammanhang."
       ],
-      "note": "'Ta upp det senare' est la façon courante de reporter un sujet. 'Ämnar återkomma' est un style administratif, celui des procès-verbaux."
+      "note": "'Ta upp det senare' est la façon courante de reporter un sujet. 'Ämnar återkomma' est un style administratif, celui des procès-verbaux.",
+      "school_fr": "J'ai l'intention de revenir sur cette question ultérieurement.",
+      "natural_fr": "J'en reparle plus tard."
     },
     {
       "id": "C2-09",
@@ -598,7 +714,9 @@
         "Det förhåller sig utan tvekan på det viset.",
         "Det kan icke förnekas att förhållandet är sådant."
       ],
-      "note": "'Väl' et 'ändå' sont des particules orales qui adoucissent une concession. Les versions scolaires sont correctes mais livresques."
+      "note": "'Väl' et 'ändå' sont des particules orales qui adoucissent une concession. Les versions scolaires sont correctes mais livresques.",
+      "school_fr": "On peut difficilement nier que les choses se présentent ainsi.",
+      "natural_fr": "C'est quand même vrai."
     },
     {
       "id": "C2-10",
@@ -608,7 +726,9 @@
         "Det är föga sannolikt att förslaget godkänns i sin nuvarande utformning.",
         "Förslaget har föga utsikter att bli godkänt i nuvarande skick."
       ],
-      "note": "'Går knappast igenom så här' (« ça ne passera guère comme ça ») est familier. Les versions scolaires sont correctes mais soutenues."
+      "note": "'Går knappast igenom så här' (« ça ne passera guère comme ça ») est familier. Les versions scolaires sont correctes mais soutenues.",
+      "school_fr": "Il est peu probable que la proposition soit approuvée sous sa forme actuelle.",
+      "natural_fr": "La proposition passera pas comme ça."
     }
   ]
 }

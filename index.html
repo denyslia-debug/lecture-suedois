@@ -4243,7 +4243,9 @@ function wordOrderReveal(it) {
   return h("section", { class: "sit-reveal", "aria-label": "Phrase correcte" },
     h("span", { class: "label", text: "Phrase correcte" }),
     h("p", { class: "sit-sv" }, h("span", { lang: "sv", text: it.sv }),
-      h("button", { class: "btn", type: "button", "aria-label": "Écouter la phrase correcte", onclick: () => wordOrderSpeak(it.sv) }, icon("speaker"), "Écouter")));
+      h("button", { class: "btn", type: "button", "aria-label": "Écouter la phrase correcte", onclick: () => wordOrderSpeak(it.sv) }, icon("speaker"), "Écouter")),
+    h("span", { class: "label", text: "Traduction" }),
+    h("p", { class: "wo-en", lang: "fr", text: it.en }));
 }
 /** End of a level: the score, then play again or choose another level. */
 function wordOrderEnd() {
@@ -4444,11 +4446,13 @@ function colloquialReveal(it) {
     h("div", { class: "col-compare" },
       h("div", { class: "col-card" },
         h("span", { class: "label", text: "Manuel" }),
-        h("p", { class: "col-sv", lang: "sv", text: it.school })),
+        h("p", { class: "col-sv", lang: "sv", text: it.school }),
+        h("p", { class: "wo-en", lang: "fr", text: it.school_fr })),
       h("div", { class: "col-card is-natural" },
         h("span", { class: "label", text: "Langue courante" }),
         h("p", { class: "col-sv", lang: "sv" }, h("span", { lang: "sv", text: it.natural }),
-          synth ? h("button", { class: "btn", type: "button", "aria-label": "Écouter la version courante", onclick: () => colloquialSpeak(it.natural) }, icon("speaker"), "Écouter") : null))),
+          synth ? h("button", { class: "btn", type: "button", "aria-label": "Écouter la version courante", onclick: () => colloquialSpeak(it.natural) }, icon("speaker"), "Écouter") : null),
+        h("p", { class: "wo-en", lang: "fr", text: it.natural_fr }))),
     h("span", { class: "label", text: "Registre" }),
     h("p", { class: "sit-style", text: it.note }));
 }
